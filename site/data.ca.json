@@ -1,58 +1,58 @@
 {
  "nota": "Dades reals del sènior masculí (fulls d’estadística i calendari de lliga a Drive) i cròniques del femení A a partir dels posts del club a Instagram.",
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "equipo": "Sènior masculí",
  "temporada": {
   "competicion": "Primera Nacional",
-  "nota_stats": "Mitjanes dels partits amb full d’estadística (jornades 2, 3, 5, 7, 10 i 11).",
+  "nota_stats": "Mitjanes dels partits amb full d’estadística (jornades 2, 3, 5, 7, 10, 11 i 12).",
   "numeros": [
    [
     "Side-out",
-    "64,9%"
+    "63,6%"
    ],
    [
     "Recepció positiva",
-    "68%"
+    "69%"
    ],
    [
     "Blocs per partit",
-    "11,4"
+    "11,8"
    ],
    [
     "Eficàcia en atac",
-    "28%"
+    "27%"
    ]
   ],
   "lideres": [
    [
     "Màxim anotador",
     "Jan Joustra",
-    "104 punts"
+    "132 punts"
    ],
    [
     "Millor atacant",
     "Nicolau Joustra",
-    "54% d’eficàcia"
+    "51% d’eficàcia"
    ],
    [
     "Rei del bloc",
     "Nicolau Joustra",
-    "38 punts de bloc"
+    "41 punts de bloc"
    ],
    [
     "Millor receptor",
     "Miguel Alcañiz",
-    "71% positiva"
+    "73% positiva"
    ],
    [
     "Millor defensa",
-    "Sergio Ares",
-    "70% positiva"
+    "Richard",
+    "68% positiva"
    ],
    [
     "Més asos",
     "Jan Joustra",
-    "9 asos"
+    "11 asos"
    ]
   ]
  },
@@ -312,9 +312,18 @@
    "rival": "Club Voleibol Eivissa",
    "corto": "Eivissa",
    "pabellon": "Poliesportiu Des Viver",
-   "res": null,
-   "sets": null,
-   "cronica": null
+   "res": [
+    3,
+    2
+   ],
+   "sets": [
+    "25-22",
+    "25-21",
+    "16-25",
+    "20-25",
+    "15-13"
+   ],
+   "cronica": "sm-j12"
   },
   {
    "j": 13,
@@ -428,6 +437,85 @@
   }
  ],
  "cronicas": [
+  {
+   "id": "sm-j12",
+   "fecha": "2026-12-20",
+   "jornada": "Jornada 12",
+   "rival": "Club Voleibol Eivissa",
+   "local": false,
+   "marcador": [
+    3,
+    2
+   ],
+   "sets": [
+    "25-22",
+    "25-21",
+    "16-25",
+    "20-25",
+    "15-13"
+   ],
+   "foto": "img/sm-equipo.jpg",
+   "titulo": "Revenja a Eivissa: 3–2 patint fins al tie-break",
+   "entradilla": "L’equip que ens va guanyar a l’estrena va caure a la seva pista. Jan Joustra va signar 28 punts i Mundet va guanyar el cinquè set 15-13 amb dos punts menys en el total.",
+   "texto": [
+    "El sènior masculí va obrir la segona volta amb una victòria de les que valen doble: 3–2 a la pista del Club Voleibol Eivissa (25-22, 25-21, 16-25, 20-25, 15-13), el rival que l’havia guanyat 1–3 al primer partit de la temporada. Tercera victòria seguida, i això que en el total de punts l’Eivissa en va sumar més: 106 a 101.",
+    "El segon set resumeix el partit. Amb 3-4 al marcador, l’Eivissa va encadenar nou punts seguits fins al 3-13. Mundet no es va rendir, va remuntar punt a punt i es va endur el set 25-21 per posar-se 2–0.",
+    "El rival va reaccionar al tercer i al quart (16-25 i 20-25) i el partit se’n va anar al tie-break, que Mundet va tancar 15-13.",
+    "Jan Joustra va ser el gran protagonista amb 28 punts: 23 en atac, 3 de bloc i 2 asos. Nicolau Joustra en va sumar 17, amb el millor atac de l’equip (40% d’eficàcia), Sergio Ares 12 i Vidal Martinez 10, quatre d’ells de bloc.",
+    "El bloc va tornar a marcar diferències, amb 14 punts, i la recepció va respondre: 73% positiva, amb un 84% de Miguel Alcañiz en 25 recepcions. Amb Caf a pista després d’entrar de canvi, el parcial va ser de 22–11.",
+    "La cara menys bona van ser els errors: 51 de propis, gairebé el doble de la mitjana, i un 20% d’eficàcia en atac. Guanyar així, a fora i contra un rival que ja ens havia vençut, diu molt del caràcter de l’equip."
+   ],
+   "claves": [
+    [
+     "Punts de Jan Joustra",
+     "28"
+    ],
+    [
+     "Punts de bloc",
+     "14"
+    ],
+    [
+     "Recepció positiva",
+     "73%"
+    ],
+    [
+     "Tie-break",
+     "15-13"
+    ]
+   ],
+   "mvp": "Jan Joustra",
+   "anotadores": [
+    [
+     "Jan Joustra",
+     28
+    ],
+    [
+     "Nicolau Joustra",
+     17
+    ],
+    [
+     "Sergio Ares",
+     12
+    ],
+    [
+     "Vidal Martinez",
+     10
+    ]
+   ],
+   "analista": {
+    "bien": [
+     "El bloc suma punts: 14 al partit, una arma diferencial a la categoria.",
+     "La recepció aguanta fins i tot en un partit llarg: 73% positiva, amb Miguel Alcañiz al 84%.",
+     "Caf entra i suma: amb ell a pista després del canvi l’equip va guanyar 22–11. És un recurs que funciona."
+    ],
+    "mejorar": [
+     "Tallar abans les ratxes: n’encaixem 12 de tres o més punts seguits i només en fem 7. Temps mort al segon punt seguit en contra.",
+     "Baixar els errors propis (51) i pujar l’eficàcia en atac (20%, davant del 28% de mitjana).",
+     "La rotació 4 és la que més costa (9–14): revisar el servei i l’organització de bloc i defensa en aquesta rotació."
+    ]
+   },
+   "equipo": "SM"
+  },
   {
    "id": "sm-j11",
    "fecha": "2026-12-12",
@@ -2949,19 +3037,19 @@
    "dorsal": 10,
    "nombre": "Nicolas Santin",
    "pos": "Col·locador",
-   "sets": 24,
+   "sets": 29,
    "stats": [
     [
      "Assistències",
-     "208"
+     "245"
     ],
     [
      "% assistència",
-     "43%"
+     "42%"
     ],
     [
      "Blocs",
-     "9"
+     "10"
     ]
    ]
   },
@@ -2969,15 +3057,15 @@
    "dorsal": 8,
    "nombre": "Caf",
    "pos": "Col·locador",
-   "sets": 4,
+   "sets": 6,
    "stats": [
     [
      "Assistències",
-     "6"
+     "12"
     ],
     [
      "% assistència",
-     "46%"
+     "43%"
     ],
     [
      "Asos",
@@ -2996,19 +3084,19 @@
    "dorsal": 7,
    "nombre": "Jan Joustra",
    "pos": "Receptor",
-   "sets": 24,
+   "sets": 29,
    "stats": [
     [
      "Punts",
-     "104"
+     "132"
     ],
     [
      "Eficàcia atac",
-     "24%"
+     "23%"
     ],
     [
      "Asos",
-     "9"
+     "11"
     ]
    ]
   },
@@ -3036,19 +3124,19 @@
    "dorsal": 9,
    "nombre": "Dario Sanchez",
    "pos": "Receptor",
-   "sets": 12,
+   "sets": 17,
    "stats": [
     [
      "Punts",
-     "20"
+     "22"
     ],
     [
      "Eficàcia atac",
-     "24%"
+     "20%"
     ],
     [
      "Recepció +",
-     "67%"
+     "58%"
     ]
    ]
   },
@@ -3072,19 +3160,19 @@
    "dorsal": 24,
    "nombre": "Sergio Ares",
    "pos": "Oposat",
-   "sets": 23,
+   "sets": 28,
    "stats": [
     [
      "Punts",
-     "56"
+     "68"
     ],
     [
      "Eficàcia atac",
-     "22%"
+     "21%"
     ],
     [
      "Defensa +",
-     "70%"
+     "64%"
     ]
    ]
   },
@@ -3092,19 +3180,19 @@
    "dorsal": 19,
    "nombre": "Nicolau Joustra",
    "pos": "Central",
-   "sets": 24,
+   "sets": 29,
    "stats": [
     [
      "Punts",
-     "90"
+     "107"
     ],
     [
      "Blocs",
-     "38"
+     "41"
     ],
     [
      "Eficàcia atac",
-     "54%"
+     "51%"
     ]
    ]
   },
@@ -3112,15 +3200,15 @@
    "dorsal": 12,
    "nombre": "Leo Oreo",
    "pos": "Central",
-   "sets": 16,
+   "sets": 19,
    "stats": [
     [
      "Punts",
-     "25"
+     "26"
     ],
     [
      "Blocs",
-     "8"
+     "9"
     ],
     [
      "Asos",
@@ -3132,19 +3220,19 @@
    "dorsal": 11,
    "nombre": "Vidal Martinez",
    "pos": "Central",
-   "sets": 13,
+   "sets": 17,
    "stats": [
     [
      "Punts",
-     "23"
+     "33"
     ],
     [
      "Blocs",
-     "10"
+     "14"
     ],
     [
      "Eficàcia atac",
-     "27%"
+     "24%"
     ]
    ]
   },
@@ -3152,19 +3240,19 @@
    "dorsal": 5,
    "nombre": "Miguel Alcañiz",
    "pos": "Líbero",
-   "sets": 21,
+   "sets": 26,
    "stats": [
     [
      "Recepcions",
-     "118"
+     "143"
     ],
     [
      "Recepció +",
-     "71%"
+     "73%"
     ],
     [
      "Defenses",
-     "72"
+     "97"
     ]
    ]
   },
@@ -3189,6 +3277,6 @@
    ]
   }
  ],
- "plantilla_nota": "Sets jugats i números acumulats als partits amb full d’estadística (J2, J3, J5, J7, J10 i J11).",
+ "plantilla_nota": "Sets jugats i números acumulats als partits amb full d’estadística (J2, J3, J5, J7, J10, J11 i J12).",
  "lang": "ca"
 }

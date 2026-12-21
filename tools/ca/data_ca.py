@@ -13,6 +13,11 @@ STR = {
 "Mejor defensa": "Millor defensa", "Más ases": "Més asos", "Puntos por partido": "Punts per partit", "Saque directo": "Servei directe",
 "104 puntos": "104 punts", "54% de eficacia": "54% d’eficàcia", "38 puntos de bloqueo": "38 punts de bloc", "71% positiva": "71% positiva",
 "70% positiva": "70% positiva", "9 ases": "9 asos",
+"Medias de los partidos con hoja de estadística (jornadas 2, 3, 5, 7, 10, 11 y 12).": "Mitjanes dels partits amb full d’estadística (jornades 2, 3, 5, 7, 10, 11 i 12).",
+"132 puntos": "132 punts", "51% de eficacia": "51% d’eficàcia", "41 puntos de bloqueo": "41 punts de bloc", "73% positiva": "73% positiva",
+"68% positiva": "68% positiva", "11 ases": "11 asos",
+"Sets jugados y números acumulados en los partidos con hoja de estadística (J2, J3, J5, J7, J10, J11 y J12).": "Sets jugats i números acumulats als partits amb full d’estadística (J2, J3, J5, J7, J10, J11 i J12).",
+"Jornada 12": "Jornada 12", "Puntos de Jan Joustra": "Punts de Jan Joustra", "Tie-break": "Tie-break",
 # calendari
 "Pabellón Julio Méndez": "Pavelló Julio Méndez", "CN Sabadell · Les Naus, pab. 3": "CN Sabadell · Les Naus, pav. 3",
 "Directo": "Directe", "Partido": "Partit", "Resumen": "Resum",
@@ -131,6 +136,21 @@ STR = {
 }
 
 CRON = {
+"sm-j12": dict(
+ titulo="Revenja a Eivissa: 3–2 patint fins al tie-break",
+ entradilla="L’equip que ens va guanyar a l’estrena va caure a la seva pista. Jan Joustra va signar 28 punts i Mundet va guanyar el cinquè set 15-13 amb dos punts menys en el total.",
+ texto=["El sènior masculí va obrir la segona volta amb una victòria de les que valen doble: 3–2 a la pista del Club Voleibol Eivissa (25-22, 25-21, 16-25, 20-25, 15-13), el rival que l’havia guanyat 1–3 al primer partit de la temporada. Tercera victòria seguida, i això que en el total de punts l’Eivissa en va sumar més: 106 a 101.",
+  "El segon set resumeix el partit. Amb 3-4 al marcador, l’Eivissa va encadenar nou punts seguits fins al 3-13. Mundet no es va rendir, va remuntar punt a punt i es va endur el set 25-21 per posar-se 2–0.",
+  "El rival va reaccionar al tercer i al quart (16-25 i 20-25) i el partit se’n va anar al tie-break, que Mundet va tancar 15-13.",
+  "Jan Joustra va ser el gran protagonista amb 28 punts: 23 en atac, 3 de bloc i 2 asos. Nicolau Joustra en va sumar 17, amb el millor atac de l’equip (40% d’eficàcia), Sergio Ares 12 i Vidal Martinez 10, quatre d’ells de bloc.",
+  "El bloc va tornar a marcar diferències, amb 14 punts, i la recepció va respondre: 73% positiva, amb un 84% de Miguel Alcañiz en 25 recepcions. Amb Caf a pista després d’entrar de canvi, el parcial va ser de 22–11.",
+  "La cara menys bona van ser els errors: 51 de propis, gairebé el doble de la mitjana, i un 20% d’eficàcia en atac. Guanyar així, a fora i contra un rival que ja ens havia vençut, diu molt del caràcter de l’equip."],
+ analista={"bien":["El bloc suma punts: 14 al partit, una arma diferencial a la categoria.",
+   "La recepció aguanta fins i tot en un partit llarg: 73% positiva, amb Miguel Alcañiz al 84%.",
+   "Caf entra i suma: amb ell a pista després del canvi l’equip va guanyar 22–11. És un recurs que funciona."],
+  "mejorar":["Tallar abans les ratxes: n’encaixem 12 de tres o més punts seguits i només en fem 7. Temps mort al segon punt seguit en contra.",
+   "Baixar els errors propis (51) i pujar l’eficàcia en atac (20%, davant del 28% de mitjana).",
+   "La rotació 4 és la que més costa (9–14): revisar el servei i l’organització de bloc i defensa en aquesta rotació."]}),
 "sm-j11": dict(
  titulo="Un mur al Carmel: 3–0 al Tren de Sóller",
  entradilla="Dotze punts de bloc, la millor recepció del curs i només 57 punts cedits. Mundet tanca la primera volta amb la seva vuitena victòria.",
