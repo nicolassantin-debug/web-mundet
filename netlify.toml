@@ -1,0 +1,160 @@
+# Web del CV Mundet en Netlify: se publica la carpeta site/ tal cual (no hay paso de build)
+[build]
+  publish = "site"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    X-Frame-Options = "SAMEORIGIN"
+    # Quitar esta línea el día que la web pase al dominio voleibolmundet.com (evita que Google indexe la dirección provisional)
+    X-Robots-Tag = "noindex"
+
+# data.json cambia cada semana: que el navegador pregunte siempre si hay versión nueva
+[[headers]]
+  for = "/data.json"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+# Direcciones de la web antigua de Wix (para no romper enlaces guardados ni Google)
+[[redirects]]
+  from = "/sponsors"
+  to = "/#patrocinio"
+  status = 301
+
+[[redirects]]
+  from = "/contacto"
+  to = "/#contacto"
+  status = 301
+
+[[redirects]]
+  from = "/inscripciones"
+  to = "/#unete"
+  status = 301
+
+[[redirects]]
+  from = "/documentos"
+  to = "/#unete"
+  status = 301
+
+[[redirects]]
+  from = "/historia"
+  to = "/#historia"
+  status = 301
+
+[[redirects]]
+  from = "/club"
+  to = "/#historia"
+  status = 301
+
+[[redirects]]
+  from = "/tecnicos"
+  to = "/#staff"
+  status = 301
+
+[[redirects]]
+  from = "/tienda"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/seniors-masculinos"
+  to = "/#resultados"
+  status = 301
+
+[[redirects]]
+  from = "/copia-de-seniors-masculinos"
+  to = "/#resultados"
+  status = 301
+
+[[redirects]]
+  from = "/seniors-femeninos"
+  to = "/#cronicas"
+  status = 301
+
+[[redirects]]
+  from = "/copia-de-seniors-femeninos"
+  to = "/#cronicas"
+  status = 301
+
+[[redirects]]
+  from = "/escolares"
+  to = "/#cantera"
+  status = 301
+
+[[redirects]]
+  from = "/federados"
+  to = "/#cantera"
+  status = 301
+
+[[redirects]]
+  from = "/cadete"
+  to = "/#cantera"
+  status = 301
+
+[[redirects]]
+  from = "/junior-femenino"
+  to = "/#cantera"
+  status = 301
+
+[[redirects]]
+  from = "/junior-masculino"
+  to = "/#cantera"
+  status = 301
+
+[[redirects]]
+  from = "/copia-de-junior-a"
+  to = "/#cantera"
+  status = 301
+
+[[redirects]]
+  from = "/juveniles-masculinos"
+  to = "/#cantera"
+  status = 301
+
+[[redirects]]
+  from = "/copia-de-infantil-femenino"
+  to = "/#cantera"
+  status = 301
+
+[[redirects]]
+  from = "/escolar-juvenil-femenino"
+  to = "/#cantera"
+  status = 301
+
+[[redirects]]
+  from = "/escolar-cadete-masculino"
+  to = "/#cantera"
+  status = 301
+
+[[redirects]]
+  from = "/escolar-cadete-femenino"
+  to = "/#cantera"
+  status = 301
+
+[[redirects]]
+  from = "/escolar-infantil-masculino"
+  to = "/#cantera"
+  status = 301
+
+[[redirects]]
+  from = "/escolar-infantil-femenino"
+  to = "/#cantera"
+  status = 301
+
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
