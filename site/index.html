@@ -75,7 +75,7 @@ header.on{background:color-mix(in srgb,var(--navy2) 88%,transparent);backdrop-fi
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .stage{position:relative;aspect-ratio:1/1;width:100%;max-width:560px;justify-self:end}
 .stage svg{width:100%;height:100%;overflow:visible}
-#ball{transform-box:fill-box;transform-origin:center}
+#trail1,#trail2{transform-box:fill-box}
 .marq{position:absolute;left:0;right:0;bottom:0;background:var(--sun);color:var(--navy);overflow:hidden;transform:rotate(-1.5deg) translateY(30%);transform-origin:left}
 .marq div{display:flex;width:max-content;animation:mq 30s linear infinite;padding:14px 0;font-weight:850;font-stretch:125%;font-size:20px;white-space:nowrap}
 .marq span{padding:0 22px;display:flex;align-items:center;gap:22px}
@@ -468,11 +468,13 @@ dialog#art[open]{animation:dlg .45s cubic-bezier(.2,.8,.2,1)}
 .kt:hover{transform:translateY(-2px)}
 .kt[aria-pressed=true]{border-color:var(--hot)}
 .kt b{font-weight:800;line-height:1.15}.kt small{color:var(--soft);font-size:12.5px;font-weight:600}
-.kt .rec{display:flex;justify-content:space-between;align-items:center;font-weight:850;font-stretch:125%;font-size:15px}
-.form{display:flex;gap:4px}.form i{width:10px;height:10px;border-radius:50%;background:var(--sun)}.form i.l{background:var(--line)}
+.kt .rec{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:850;font-stretch:125%;font-size:15px}
+.kt .recN{white-space:nowrap}.kt .recN.none{font-size:12.5px;font-weight:650;font-stretch:100%;color:var(--soft)}
+.kform{display:flex;gap:4px}.kform i{font-style:normal;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;font-size:11px;font-weight:900;font-stretch:100%;background:var(--sun);color:var(--navy)}.kform i.l{background:#ffffff1f;color:#ffffffb3}
 .wk{margin-top:34px}.wk>header{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;margin-bottom:12px;padding-bottom:10px;border-bottom:2px solid var(--line)}
 .wk h3{font-size:22px}.wk .sc{font-weight:750;color:var(--soft);font-size:14px}.wk>header a{margin-left:auto;font-weight:750;color:var(--hot);text-decoration:none;font-size:14px}
 .kEmpty{color:var(--soft)}
+.pageHead p a{color:var(--sun);font-weight:750}
 /* instagram promo */
 .igBand{position:relative;overflow:hidden;border-radius:28px;padding:clamp(22px,4vw,40px);color:#fff;background:radial-gradient(130% 160% at 0% 100%,#feda75 0%,#fa7e1e 22%,#d62976 48%,#962fbf 74%,#4f5bd5 100%);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;align-items:center;margin-bottom:34px}
 .igBand>svg{width:68px;height:68px;fill:#fff}
@@ -708,6 +710,7 @@ dialog#ytDlg::backdrop{background:#071533e6;backdrop-filter:blur(6px)}
       <svg viewBox="0 0 500 500">
         <defs>
           <radialGradient id="glow"><stop offset="0" stop-color="#ffd21f" stop-opacity=".45"/><stop offset="1" stop-color="#ffd21f" stop-opacity="0"/></radialGradient>
+          <radialGradient id="bShade" cx=".32" cy=".28" r=".85"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset=".8" stop-color="#000" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></radialGradient>
           <pattern id="net" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 0H18V18" fill="none" stroke="#ffffff55" stroke-width="1.4"/></pattern>
         </defs>
         <circle cx="250" cy="200" r="220" fill="url(#glow)"/>
@@ -715,11 +718,7 @@ dialog#ytDlg::backdrop{background:#071533e6;backdrop-filter:blur(6px)}
         <rect x="20" y="290" width="460" height="90" fill="url(#net)"/>
         <rect x="16" y="282" width="468" height="12" rx="4" fill="#fff"/>
         <rect x="14" y="280" width="8" height="200" fill="#c7d1ee"/><rect x="478" y="280" width="8" height="200" fill="#c7d1ee"/>
-        <g id="ball">
-          <circle cx="250" cy="150" r="78" fill="#ffd21f"/>
-          <g fill="none" stroke="#0a1d45" stroke-width="6" stroke-linecap="round"><path d="M250 150C258 118 280 96 312 90M250 150C222 158 196 180 184 206M250 150C270 170 280 198 276 226"/><path d="M216 80C246 100 286 70 322 104M178 122C204 150 178 186 200 218M300 218C278 196 300 160 328 160"/></g>
-          <path d="M250 72a78 78 0 0 1 0 156" fill="#0a1d45" opacity=".14"/>
-        </g>
+        <g id="ball" transform="translate(250 150)"><circle id="trail2" r="78" fill="#ffd21f" opacity="0"/><circle id="trail1" r="78" fill="#ffd21f" opacity="0"/><g id="bSpin"><path fill="#1d4fb8" d="M0 0Q31.1 -37.0 78.0 0.0A78 78 0 0 1 39.0 67.5Q47.6 8.4 0 0Z"/><path fill="#ffd21f" d="M0 0Q47.6 8.4 39.0 67.5A78 78 0 0 1 -39.0 67.5Q16.5 45.4 0 0Z"/><path fill="#1d4fb8" d="M0 0Q16.5 45.4 -39.0 67.5A78 78 0 0 1 -78.0 0.0Q-31.1 37.0 0 0Z"/><path fill="#ffd21f" d="M0 0Q-31.1 37.0 -78.0 0.0A78 78 0 0 1 -39.0 -67.5Q-47.6 -8.4 0 0Z"/><path fill="#1d4fb8" d="M0 0Q-47.6 -8.4 -39.0 -67.5A78 78 0 0 1 39.0 -67.5Q-16.5 -45.4 0 0Z"/><path fill="#ffd21f" d="M0 0Q-16.5 -45.4 39.0 -67.5A78 78 0 0 1 78.0 -0.0Q31.1 -37.0 0 0Z"/><g fill="none" stroke="#0a1d45" stroke-width="2.2" stroke-linecap="round"><path d="M0 0Q31.1 -37.0 78.0 0.0"/><path d="M13.9 2.0Q52.1 -21.0 67.5 39.0" stroke-opacity=".28"/><path d="M0 0Q47.6 8.4 39.0 67.5"/><path d="M5.3 13.0Q44.3 34.6 0.0 78.0" stroke-opacity=".28"/><path d="M0 0Q16.5 45.4 -39.0 67.5"/><path d="M-8.6 11.1Q-7.8 55.6 -67.5 39.0" stroke-opacity=".28"/><path d="M0 0Q-31.1 37.0 -78.0 0.0"/><path d="M-13.9 -2.0Q-52.1 21.0 -67.5 -39.0" stroke-opacity=".28"/><path d="M0 0Q-47.6 -8.4 -39.0 -67.5"/><path d="M-5.3 -13.0Q-44.3 -34.6 -0.0 -78.0" stroke-opacity=".28"/><path d="M0 0Q-16.5 -45.4 39.0 -67.5"/><path d="M8.6 -11.1Q7.8 -55.6 67.5 -39.0" stroke-opacity=".28"/></g></g><circle r="78" fill="url(#bShade)"/></g>
       </svg>
     </div>
   </div>
@@ -980,7 +979,7 @@ dialog#ytDlg::backdrop{background:#071533e6;backdrop-filter:blur(6px)}
 </div>
 
 <div class="view" data-v="resultados" hidden>
-  <div class="pageHead"><img src="img/sm-equipo2.jpg" alt="" style="object-position:center 45%"><div class="wrap"><div class="tag">Sénior masculino · Primera Nacional</div><h1>Resultados</h1><p>Calendario, marcadores y números de la temporada 2026–27.</p></div></div>
+  <div class="pageHead"><img src="img/sm-equipo2.jpg" alt="" style="object-position:center 45%"><div class="wrap"><div class="tag">Primer equipo · Sénior masculino · Primera Nacional</div><h1>Resultados</h1><p>Calendario, marcadores y números del primer equipo en la temporada 2026–27. Los resultados de los equipos base están en <a href="#cantera">Cantera</a> y las crónicas del sénior femenino, en <a href="#cronicas">Crónicas</a>.</p></div></div>
   <section>
     <div class="wrap">
       <div class="season rv" id="season"></div>
@@ -1089,7 +1088,7 @@ car.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='A
 
 /* gallery */
 const gal=[['g1','img/campeones.jpg','Sénior masculino, campeones'],['g2','img/fem-b.jpg','Equipo femenino federado'],['g3','img/partido/p3.jpg','Remate en el Carmel'],['g4','img/pina.jpg','Piña antes de sacar'],['g5','img/fem-d.jpg','Equipo femenino en el pabellón'],['g6','img/partido/p1.jpg','Saque en salto']];
-$('#gal').innerHTML=gal.map(([g,i,t])=>`<figure class="ph ${g}"><img src="${i}" alt="${t}" loading="lazy"><figcaption>${t}</figcaption></figure>`).join('');
+$('#gal').innerHTML=gal.map(([g,i,t])=>`<figure class="ph ${g}"><img src="${i}" alt="${t}" loading="lazy"></figure>`).join('');
 
 /* sponsor wall */
 $('#wall').classList.add('logoRow');
@@ -1130,13 +1129,20 @@ if(!RM&&matchMedia('(hover:hover)').matches){
   const court=$('#court');$('#heroS').addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;court.style.transform=`translate(${x*-30}px,${y*-20}px) scale(1.06)`});
 }
 
-/* bouncing ball */
+/* rally ball: cruza la red de lado a lado */
 if(!RM){
-  const ball=$('#ball'),sh=$('#shadow');let t0=null;
-  const loop=t=>{t0??=t;const p=((t-t0)/1400)%1,h=Math.sin(p*Math.PI);
-    const y=-h*120+40,sq=p<.06||p>.94?1.12:1;
-    ball.style.transform=`translateY(${y}px) rotate(${(t-t0)/8}deg) scale(${sq},${2-sq})`;
-    sh.setAttribute('rx',(90-h*45).toFixed(1));sh.setAttribute('opacity',(.4-h*.25).toFixed(2));
+  const ball=$('#ball'),spin=$('#bSpin'),sh=$('#shadow'),t1=$('#trail1'),t2=$('#trail2');
+  const pos=t=>{const p=(t/1700)%2,dir=p<1?1:-1,u=p%1;          // u: 0→1 en cada cruce
+    return{x:250+dir*(u*2-1)*150,y:205-Math.sin(u*Math.PI)*150,u,dir}};
+  let t0=null,rot=0,last=0;
+  const loop=t=>{t0??=t;const e=t-t0,q=pos(e),dt=Math.min(e-last,50);last=e;
+    rot+=q.dir*dt*.45;
+    const sq=q.u<.05||q.u>.95?.92:1;
+    ball.setAttribute('transform',`translate(${q.x.toFixed(1)} ${q.y.toFixed(1)}) scale(${(2-sq).toFixed(2)} ${sq})`);
+    spin.setAttribute('transform',`rotate(${rot.toFixed(1)})`);
+    [[t1,90,.14],[t2,180,.07]].forEach(([c,lag,o])=>{const k=pos(Math.max(e-lag,0));c.setAttribute('transform',`translate(${(k.x-q.x).toFixed(1)} ${(k.y-q.y).toFixed(1)}) scale(.9)`);c.setAttribute('opacity',o)});
+    const h=(205-q.y)/150;
+    sh.setAttribute('cx',q.x.toFixed(1));sh.setAttribute('rx',(85-h*40).toFixed(1));sh.setAttribute('opacity',(.42-h*.22).toFixed(2));
     requestAnimationFrame(loop)};
   requestAnimationFrame(loop);
 }
@@ -1379,7 +1385,7 @@ function renderKList(){
 }
 function renderKTeams(){
   $('#kTeams').innerHTML=CANT.equipos.filter(e=>kT==='all'||e.tipo===kT).map(e=>{const ms=CANT.jornadas.flatMap(j=>j.partidos.filter(p=>p.eq===e.id));const v=ms.filter(kWin).length;
-    return `<button class="kt" aria-pressed="${kSel===e.id}" data-e="${esc(e.id)}"><b>${esc(e.nombre)}</b><small>${esc(e.liga)}</small><span class="rec">${v}V – ${ms.length-v}D<span class="form" aria-label="Últimos resultados">${ms.slice(0,5).map(p=>`<i class="${kWin(p)?'':'l'}"></i>`).join('')}</span></span></button>`}).join('');
+    return `<button class="kt" aria-pressed="${kSel===e.id}" data-e="${esc(e.id)}"><b>${esc(e.nombre)}</b><small>${esc(e.liga)}</small><span class="rec">${ms.length?`<span class="recN">${v}V – ${ms.length-v}D</span><span class="kform" aria-label="Últimos resultados">${ms.slice(0,5).map(p=>`<i class="${kWin(p)?'':'l'}" title="${kWin(p)?'Victoria':'Derrota'}">${kWin(p)?'V':'D'}</i>`).join('')}</span>`:'<span class="recN none">Aún sin partidos</span>'}</span></button>`}).join('');
 }
 function renderCantera(d){const c=d.cantera;if(!c)return;CANT=c;c.equipos.forEach((e,i)=>{TINFO[e.id]=e;TORD[e.id]=i});
   const last=c.jornadas[0],v=last.partidos.filter(kWin).length;
@@ -1420,7 +1426,7 @@ function render(d){
   renderJ(NEXT&&NEXT.j>11?2:1);
   $$('#jSel button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.r==(NEXT&&NEXT.j>11?'2':'1')));
   $('#jSel').onclick=e=>{const b=e.target.closest('button');if(!b)return;$$('#jSel button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderJ(+b.dataset.r)};
-  const g=d.galeria;if(g){$('#galT').textContent='En la pista · '+g.titulo;$('#gStrip').innerHTML=g.fotos.map(([f,t])=>`<figure><img src="${esc(f)}" alt="${esc(t)}" loading="lazy"><figcaption>${esc(t)}</figcaption></figure>`).join('');
+  const g=d.galeria;if(g){$('#galT').textContent='En la pista · '+g.titulo;$('#gStrip').innerHTML=g.fotos.map(([f,t])=>`<figure><img src="${esc(f)}" alt="${esc(t)}" loading="lazy"></figure>`).join('');
     const gs=$('#gStrip'),gstep=k=>gs.scrollBy({left:k*(gs.querySelector('figure').offsetWidth+14),behavior:RM?'auto':'smooth'});$('#gPrev').onclick=()=>gstep(-1);$('#gNext').onclick=()=>gstep(1);gs.onkeydown=e=>{if(e.key==='ArrowRight')gstep(1);if(e.key==='ArrowLeft')gstep(-1)};}
   observeNew();
 }
