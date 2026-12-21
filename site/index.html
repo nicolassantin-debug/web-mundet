@@ -182,8 +182,19 @@ section{padding:clamp(70px,10vw,120px) 0}
 
 /* contact */
 .contact{background:var(--sun);color:var(--navy)}
-.cGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:50px}
-.contact h2{font-size:clamp(36px,6vw,64px)}
+.ctGrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center;position:relative;z-index:1}
+.contact{position:relative;overflow:hidden;padding-top:clamp(80px,10vw,140px)!important;padding-bottom:clamp(80px,10vw,140px)!important}
+.contact::before{content:"TU MARCA · TU MARCA · TU MARCA · ";position:absolute;left:-2%;bottom:-.18em;white-space:nowrap;font-weight:900;font-stretch:125%;font-size:clamp(90px,14vw,220px);line-height:1;color:var(--navy);opacity:.06;pointer-events:none;animation:ctMq 40s linear infinite}
+@keyframes ctMq{to{transform:translateX(-33.3%)}}
+.contact .tag{color:var(--navy);opacity:.75}
+.ctBall{left:auto;right:3%;top:40px;opacity:.18!important}
+.ctSteps{list-style:none;padding:0;margin:0 0 34px;display:flex;flex-wrap:wrap;gap:10px}
+.ctSteps li{display:flex;align-items:center;gap:8px;background:#ffffff73;border-radius:99px;padding:7px 14px 7px 7px;font-weight:750;font-size:14px;white-space:nowrap}
+.ctSteps b{width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--sun);display:grid;place-items:center;font-size:13px}
+.contact .dl>div{background:#ffffff59;border-radius:18px;padding:16px 18px}
+.contact form{padding:clamp(24px,4vw,48px);gap:20px;box-shadow:0 40px 80px -30px #0a1d4599;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.contact form:hover{transform:translateY(-4px)}
+.contact h2{font-size:clamp(44px,6.4vw,88px);line-height:.95;margin-top:10px}
 .contact .lead{font-size:19px;margin:20px 0 30px;max-width:28em}
 .dl{display:grid;gap:16px}
 .dl>div{display:flex;gap:14px;align-items:flex-start}
@@ -197,7 +208,8 @@ form textarea{min-height:110px;resize:vertical}
 form input:focus,form select:focus,form textarea:focus{border-color:var(--sun);outline:none}
 #ok{display:none;background:#ffffff14;border-radius:14px;padding:16px}
 #ok a{color:var(--sun)}
-@media(max-width:860px){.cGrid{grid-template-columns:1fr}}
+@media(max-width:860px){.ctGrid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.contact::before{animation:none}}
 @media(max-width:520px){form{grid-template-columns:1fr}}
 
 footer{background:var(--navy2);color:#c7d1ee;padding:50px 0 34px;font-size:15px}
@@ -667,6 +679,25 @@ dialog#ytDlg::backdrop{background:#071533e6;backdrop-filter:blur(6px)}
 .jc h3{font-size:24px}
 .jc p{color:var(--soft)}
 .jc .btn{margin-top:auto;align-self:flex-start;background:var(--ink);color:var(--paper)}
+.fam{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(26px,4vw,60px);align-items:center;background:linear-gradient(135deg,#1d4fb8 0%,#0f2c6e 55%,#0a1d45 100%);border:1px solid #ffffff1f;box-shadow:0 40px 80px -40px #000a;color:#fff;border-radius:32px;padding:clamp(26px,5vw,64px);margin-bottom:clamp(56px,8vw,100px);position:relative;overflow:hidden;scroll-margin-top:90px}
+.fam::after{content:"";position:absolute;right:-90px;bottom:-90px;width:360px;aspect-ratio:1;background:url(img/escudo.png) center/contain no-repeat;opacity:.07;pointer-events:none}
+.fam .tag{color:var(--sun)}
+.fam h2{font-size:clamp(34px,5vw,60px);line-height:1;margin:10px 0 16px}
+.fam>div>p{opacity:.85;font-size:18px;max-width:34em}
+.famSteps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.famSteps li{display:flex;gap:14px;align-items:center;font-size:16.5px}
+.famSteps b{flex:none;width:38px;height:38px;border-radius:50%;background:var(--sun);color:var(--navy);display:grid;place-items:center;font-weight:900}
+.famSteps strong{color:var(--sun)}
+.famCta{display:flex;flex-direction:column;gap:14px;align-items:flex-start;position:relative;z-index:1}
+.btn.big{font-size:18px;padding:19px 28px}
+.famMail{font-size:15px;opacity:.9}.famMail a{color:#fff;font-weight:750}
+.copy{background:#ffffff1f;color:#fff;border:0;border-radius:99px;padding:4px 12px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;margin-left:8px}
+.copy:hover{background:#ffffff33}
+.famNote{font-size:13.5px;opacity:.65}
+.navJoin{color:var(--sun)!important}
+.phCta{margin-top:22px}
+@media(max-width:860px){.fam{grid-template-columns:1fr}}
+
 .hist{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,50px);align-items:start;margin-top:56px}
 @media(max-width:900px){.hist{grid-template-columns:1fr}}
 .hist ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}
@@ -683,7 +714,7 @@ dialog#ytDlg::backdrop{background:#071533e6;backdrop-filter:blur(6px)}
       CV Mundet
     </a>
     <nav id="mainNav">
-      <a href="#inicio">Inicio</a><a href="#cronicas">Crónicas</a><a href="#resultados">Resultados</a><a href="#cantera">Cantera</a><a href="#plantilla">Plantilla</a><a href="#staff">Staff</a>
+      <a href="#inicio">Inicio</a><a href="#cronicas">Crónicas</a><a href="#resultados">Resultados</a><a href="#cantera">Cantera</a><a href="#plantilla">Plantilla</a><a href="#staff">Staff</a><a class="navJoin" href="#apuntate">Apúntate</a>
     </nav>
     <a class="btn y" href="#patrocinio">Patrocinio</a>
     <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
@@ -806,10 +837,13 @@ dialog#ytDlg::backdrop{background:#071533e6;backdrop-filter:blur(6px)}
 </section>
 
 <section class="contact" id="contacto">
-  <div class="wrap cGrid">
+  <img class="ball ctBall" data-spin src="img/escudo.png" alt="" aria-hidden="true">
+  <div class="wrap ctGrid">
     <div class="rv">
-      <h2>Hablemos de tu marca</h2>
+      <div class="tag">Patrocinio</div>
+      <h2>Hablemos<br>de tu marca</h2>
       <p class="lead">Te enviamos el dossier de patrocinio y preparamos una propuesta a medida en menos de una semana.</p>
+      <ol class="ctSteps"><li><b>1</b>Nos escribes</li><li><b>2</b>Recibes el dossier</li><li><b>3</b>Propuesta a medida</li></ol>
       <div class="dl">
         <div><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z M4 7l8 6 8-6"/></svg><div><b>Email</b><br>voleibolmundet@gmail.com</div></div>
         <div><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><b>Teléfono</b><br>612 53 73 40 · laborables de 10:00 a 18:00</div></div>
@@ -839,7 +873,7 @@ dialog#ytDlg::backdrop{background:#071533e6;backdrop-filter:blur(6px)}
         <div class="kicker"><i></i>Club Voleibol AA Llars Mundet · Barcelona</div>
         <h1><span class="ln"><span>Esto es</span></span><span class="ln"><span><em>Mundet.</em></span></span></h1>
         <p class="lead">Crónicas, resultados y toda la vida del club, actualizada cada semana. Desde 1962 en el Carmel.</p>
-        <div class="cta"><a class="btn y mag" href="#cronicas">Últimas crónicas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn o" href="#resultados">Resultados</a><a class="btn o" href="#cantera">Cantera</a><a class="btn o" href="#unete">Únete</a></div>
+        <div class="cta"><a class="btn y mag" href="#cronicas">Últimas crónicas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn o" href="#resultados">Resultados</a><a class="btn o" href="#cantera">Cantera</a><a class="btn o" href="#apuntate">Apúntate</a></div>
       </div>
       <aside class="next rv" id="nextMatch" aria-label="Próximo partido"></aside>
     </div>
@@ -936,10 +970,27 @@ dialog#ytDlg::backdrop{background:#071533e6;backdrop-filter:blur(6px)}
 
   <section id="unete">
     <div class="wrap">
-      <div class="head rv"><div><div class="tag">Únete al club</div><h2>Juega, entrena,<br>forma parte</h2></div><p>Buscamos jugadoras, jugadores y entrenadores de todas las edades para la temporada 2026–27.</p></div>
+      <div class="fam rv" id="apuntate">
+        <div>
+          <div class="tag">Familias</div>
+          <h2>¿Quiere jugar<br>en el Mundet?</h2>
+          <p>Tenemos equipos masculinos y femeninos de alevín a sénior, escolares y federados, en el Poliesportiu Municipal El Carmel. Escríbenos y te orientamos.</p>
+          <ol class="famSteps">
+            <li><b>1</b><span><strong>Escríbenos</strong> con el nombre y el año de nacimiento de tu hijo o hija.</span></li>
+            <li><b>2</b><span><strong>Te orientamos</strong> sobre el equipo, la categoría y los horarios que le corresponden.</span></li>
+            <li><b>3</b><span><strong>Te explicamos</strong> cómo son las pruebas de acceso y la inscripción.</span></li>
+          </ol>
+        </div>
+        <div class="famCta">
+          <a class="btn y big mag" href="mailto:voleibolmundet@gmail.com?subject=Quiero%20apuntarme%20al%20CV%20Mundet&amp;body=Hola%2C%0A%0AMe%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20para%20apuntar%20a%20mi%20hijo/a%20al%20club.%0A%0ANombre%20del%20jugador%20o%20jugadora%3A%0AA%C3%B1o%20de%20nacimiento%3A%0A%C2%BFHa%20jugado%20antes%20a%20voleibol%3F%20%C2%BFD%C3%B3nde%3F%3A%0ATel%C3%A9fono%20de%20contacto%3A%0A%0AGracias.">Quiero apuntar a mi hijo/a <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <p class="famMail">o escribe a <a href="mailto:voleibolmundet@gmail.com">voleibolmundet@gmail.com</a><button type="button" class="copy" data-copy="voleibolmundet@gmail.com">Copiar</button></p>
+          <p class="famNote">El correo se abre con una plantilla preparada: solo tienes que completar los datos.</p>
+        </div>
+      </div>
+      <div class="head rv"><div><div class="tag">Únete al club</div><h2>Pruebas, inscripciones<br>y entrenadores</h2></div><p>Toda la información para la temporada 2026–27. Si tienes cualquier duda, escríbenos.</p></div>
       <div class="join">
         <article class="jc rv"><span class="st on">Abiertas</span><h3>Pruebas de acceso</h3><p>¿Quieres jugar en el Mundet? Apúntate a las pruebas de acceso de la temporada 2026–27 y te contamos días y horarios.</p><a class="btn" href="https://forms.gle/MDorZE46wShV5EPX8" target="_blank" rel="noopener">Apuntarme →</a></article>
-        <article class="jc rv"><span class="st">Cerradas hasta el 1 de septiembre</span><h3>Inscripciones</h3><p>Las nuevas inscripciones se abren a partir del 1 de septiembre. Si tienes dudas sobre equipos, categorías o cuotas, escríbenos.</p><a class="btn" href="mailto:voleibolmundet@gmail.com?subject=Inscripciones%20CV%20Mundet">Escribir al club →</a></article>
+        <article class="jc rv"><span class="st">Cerradas hasta el 1 de septiembre</span><h3>Inscripciones</h3><p>Las nuevas inscripciones se abren a partir del 1 de septiembre. Si tienes dudas sobre equipos, categorías o cuotas, escríbenos.</p><a class="btn" href="mailto:voleibolmundet@gmail.com?subject=Quiero%20apuntarme%20al%20CV%20Mundet&amp;body=Hola%2C%0A%0AMe%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20para%20apuntar%20a%20mi%20hijo/a%20al%20club.%0A%0ANombre%20del%20jugador%20o%20jugadora%3A%0AA%C3%B1o%20de%20nacimiento%3A%0A%C2%BFHa%20jugado%20antes%20a%20voleibol%3F%20%C2%BFD%C3%B3nde%3F%3A%0ATel%C3%A9fono%20de%20contacto%3A%0A%0AGracias.">Escribir al club →</a></article>
         <article class="jc rv"><span class="st on">Abierto todo el año</span><h3>Entrenadoras y entrenadores</h3><p>¿Te gustaría entrenar a uno de nuestros equipos? Déjanos tus datos y tu experiencia y te contactamos.</p><a class="btn" href="https://forms.gle/TyLF9RKabqVMtoTy5" target="_blank" rel="noopener">Quiero entrenar →</a></article>
       </div>
       <div class="hist" id="historia">
@@ -997,7 +1048,7 @@ dialog#ytDlg::backdrop{background:#071533e6;backdrop-filter:blur(6px)}
 </div>
 
 <div class="view" data-v="cantera" hidden>
-  <div class="pageHead"><img src="img/pina.jpg" alt=""><div class="wrap"><div class="tag">Equipos base</div><h1>Cantera</h1><p>De alevín a sénior B: los resultados de todos nuestros equipos, fin de semana a fin de semana.</p></div></div>
+  <div class="pageHead"><img src="img/pina.jpg" alt=""><div class="wrap"><div class="tag">Equipos base</div><h1>Cantera</h1><p>De alevín a sénior B: los resultados de todos nuestros equipos, fin de semana a fin de semana.</p><p class="phCta"><a class="btn y" href="#apuntate">¿Quiere jugar en el Mundet? Apúntate <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p></div></div>
   <section>
     <div class="wrap">
       <div class="filters" id="kType"><button aria-pressed="true" data-t="all">Todos los equipos</button><button aria-pressed="false" data-t="Federado">Federados</button><button aria-pressed="false" data-t="Escolar">Escolares</button></div>
@@ -1129,6 +1180,8 @@ if(!RM&&matchMedia('(hover:hover)').matches){
   const court=$('#court');$('#heroS').addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;court.style.transform=`translate(${x*-30}px,${y*-20}px) scale(1.06)`});
 }
 
+document.addEventListener('click',e=>{const b=e.target.closest('.copy');if(!b)return;
+  navigator.clipboard?.writeText(b.dataset.copy).then(()=>{b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar',1800)})});
 /* rally ball: cruza la red de lado a lado */
 if(!RM){
   const ball=$('#ball'),spin=$('#bSpin'),sh=$('#shadow'),t1=$('#trail1'),t2=$('#trail2');

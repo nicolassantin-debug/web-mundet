@@ -41,12 +41,12 @@
 
 [[redirects]]
   from = "/inscripciones"
-  to = "/#unete"
+  to = "/#apuntate"
   status = 301
 
 [[redirects]]
   from = "/documentos"
-  to = "/#unete"
+  to = "/#apuntate"
   status = 301
 
 [[redirects]]
