@@ -33,17 +33,12 @@
   [headers.values]
     Cache-Control = "public, max-age=86400"
 
-# Versión en catalán: /ca sirve ca.html (las crónicas en catalán viven en /ca/cronica/)
+# Versión en catalán: /ca sirve ca.html (las crónicas en catalán viven en /ca/cronica/).
+# Netlify también sirve /ca/ con esta regla: ca.html redirige a /ca para que funcionen las rutas de imágenes.
 [[redirects]]
   from = "/ca"
   to = "/ca.html"
   status = 200
-  force = true
-
-[[redirects]]
-  from = "/ca/"
-  to = "/ca"
-  status = 301
   force = true
 
 # Direcciones de la web antigua de Wix (para no romper enlaces guardados ni Google)

@@ -4,6 +4,7 @@
 PAIRS = [
 # ---- capçalera i metadades
 ('<html lang="es">', '<html lang="ca">'),
+('<meta charset="utf-8">', '<meta charset="utf-8">\n<script>if(/\\/ca\\/+$/.test(location.pathname))location.replace(\'/ca\'+location.hash)</script>'),
 ('<title>CV Mundet · Club Voleibol AA Llars Mundet</title>', '<title>CV Mundet · Club Voleibol AA Llars Mundet</title>'),
 ('Club Voleibol AA Llars Mundet, Barcelona, desde 1962. Crónicas y resultados del sénior masculino de Primera Nacional y del sénior femenino, toda la cantera cada fin de semana, directos en YouTube y patrocinio.',
  'Club Voleibol AA Llars Mundet, Barcelona, des de 1962. Cròniques i resultats del sènior masculí de Primera Nacional i del sènior femení, tot el planter cada cap de setmana, directes a YouTube i patrocini.'),
