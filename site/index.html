@@ -6,6 +6,8 @@
 <title>CV Mundet · Club Voleibol AA Llars Mundet</title>
 <meta name="description" content="Club Voleibol AA Llars Mundet, Barcelona, desde 1962. Crónicas y resultados del sénior masculino de Primera Nacional y del sénior femenino, toda la cantera cada fin de semana, directos en YouTube y patrocinio.">
 <link rel="canonical" href="https://www.voleibolmundet.com/">
+<link rel="alternate" hreflang="es" href="https://www.voleibolmundet.com/">
+<link rel="alternate" hreflang="ca" href="https://www.voleibolmundet.com/ca">
 <meta name="theme-color" content="#0a1d45">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -729,6 +731,41 @@ dialog#ytDlg::backdrop{background:#071533e6;backdrop-filter:blur(6px)}
 .g6{grid-column:span 2}
 .hero h1{font-size:clamp(40px,5.2vw,72px)}
 @media(min-width:900px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.tile{aspect-ratio:16/10;padding:26px}.tile h3{font-size:30px}}
+
+/* ---- familias: categoría por año y pabellón ---- */
+.famMore{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0 clamp(60px,8vw,100px)}
+@media(max-width:860px){.famMore{grid-template-columns:1fr}}
+.fmc{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;gap:12px}
+.fmc h3{font-size:clamp(26px,3vw,34px);line-height:1.05}
+.fmc>p{color:var(--soft)}
+.fmSel{display:flex;flex-direction:column;gap:6px;font-weight:750;font-size:14px}
+.fmSel select{font:inherit;font-size:17px;font-weight:700;padding:13px 16px;border-radius:14px;border:1px solid var(--line);background:var(--paper2);color:var(--ink);max-width:280px}
+.catOut:empty{display:none}
+.catOut{border-radius:20px;background:var(--paper2);padding:18px 20px;display:flex;flex-direction:column;gap:10px;animation:fadeV .4s ease}
+.catOut .cat{font-size:clamp(26px,3vw,32px);font-weight:900;font-stretch:125%;line-height:1}
+.catOut .cat small{display:block;font-size:13px;font-weight:700;font-stretch:100%;color:var(--soft);margin-top:6px}
+.catTeams{display:flex;flex-wrap:wrap;gap:6px}
+.catTeams span{background:var(--paper);border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-size:13.5px;font-weight:700}
+.catTeams span i{font-style:normal;color:var(--soft);font-weight:600}
+.catOut .btn{align-self:flex-start}
+.catOut .note{font-size:13px;color:var(--soft)}
+.fmList{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:10px}
+.fmList li{display:grid;grid-template-columns:130px 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+.fmList b{font-weight:800}.fmList span{color:var(--soft)}.fmList a{color:var(--hot);font-weight:750}
+@media(max-width:600px){.fmList li{grid-template-columns:1fr;gap:2px}}
+.fmBtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:8px}
+.fmc .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+
+/* compartir crónica */
+.aShare{margin-top:30px;padding:18px 0 4px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.aShare>div{display:flex;flex-wrap:wrap;gap:8px}
+.aShare .btn{font-size:14.5px;padding:10px 18px}
+.aShare .btn.wa{background:#25d366;color:#06301a}
+.aShare .btn.o{background:var(--paper2);color:var(--ink);border:0;font:inherit;font-weight:800;font-size:14.5px;cursor:pointer}
+.navLng{font-weight:800;font-size:13px;letter-spacing:.08em;text-decoration:none;border:1px solid rgba(255,255,255,.4);border-radius:99px;padding:6px 11px;opacity:.9;transition:border-color .2s,opacity .2s}
+.navLng:hover{opacity:1;border-color:var(--sun)}
+@media(max-width:820px){.navLng{margin-left:auto}.nav .navLng+.btn{margin-left:0}}
+.lngM{display:none}@media(max-width:820px){.lngM{display:block}}@media(max-width:480px){.navLng{display:none}.nav .navLng+.btn{margin-left:auto}}
 </style>
 </head>
 <body>
@@ -740,8 +777,9 @@ dialog#ytDlg::backdrop{background:#071533e6;backdrop-filter:blur(6px)}
       CV Mundet
     </a>
     <nav id="mainNav">
-      <a href="#inicio">Inicio</a><a href="#cronicas">Crónicas</a><a href="#resultados">Resultados</a><a href="#cantera">Cantera</a><a href="#plantilla">Plantilla</a><a href="#staff">Staff</a><a class="navJoin" href="#apuntate">Apúntate</a>
+      <a href="#inicio">Inicio</a><a href="#cronicas">Crónicas</a><a href="#resultados">Resultados</a><a href="#cantera">Cantera</a><a href="#plantilla">Plantilla</a><a href="#staff">Staff</a><a class="navJoin" href="#apuntate">Apúntate</a><a class="lngM" href="/ca" hreflang="ca" lang="ca">Català</a>
     </nav>
+    <a class="navLng" href="/ca" hreflang="ca" lang="ca" aria-label="Versió en català">CA</a>
     <a class="btn y" href="#patrocinio">Patrocinio</a>
     <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
   </div>
@@ -1013,6 +1051,25 @@ dialog#ytDlg::backdrop{background:#071533e6;backdrop-filter:blur(6px)}
           <p class="famNote">El correo se abre con una plantilla preparada: solo tienes que completar los datos.</p>
         </div>
       </div>
+      <div class="famMore">
+        <div class="fmc rv" id="categoria">
+          <div class="tag">Temporada 2026–27</div>
+          <h3>¿En qué equipo jugaría?</h3>
+          <p>Elige el año de nacimiento y te decimos su categoría y nuestros equipos de esa edad.</p>
+          <label class="fmSel"><span>Año de nacimiento</span><select id="yearSel"><option value="">Elige un año</option></select></label>
+          <div id="catOut" class="catOut" aria-live="polite"></div>
+        </div>
+        <div class="fmc rv" id="pabellon">
+          <div class="tag">Dónde entrenamos</div>
+          <h3>CEM El Carmel</h3>
+          <p>Entrenamos y jugamos en casa en el pabellón del Centre Esportiu Municipal del Carmel, en el barrio del Carmel (Horta-Guinardó).</p>
+          <ul class="fmList">
+            <li><b>Horarios</b><span>Cada equipo tiene los suyos: te los enviamos cuando nos escribas.</span></li>
+            <li><b>Partidos en casa</b><span>El sénior masculino juega casi siempre en sábado a las 16:00: consulta el calendario en <a href="#resultados">Resultados</a>. La cantera juega durante el fin de semana.</span></li>
+          </ul>
+          <div class="fmBtns"><a class="btn y" href="https://www.google.com/maps/search/?api=1&amp;query=41.4232076%2C2.1585710" target="_blank" rel="noopener">Ver en el mapa</a><a class="btn ghost" href="https://com-shi-va.barcelona.cat/es/plan_your_route?desde=&amp;hasta=41.42320763393713,2.158570959948397&amp;hasta_txt=Centre+Esportiu+Municipal+del+Carmel" target="_blank" rel="noopener">Cómo llegar en transporte público</a></div>
+        </div>
+      </div>
       <div class="head rv"><div><div class="tag">Únete al club</div><h2>Pruebas, inscripciones<br>y entrenadores</h2></div><p>Toda la información para la temporada 2026–27. Si tienes cualquier duda, escríbenos.</p></div>
       <div class="join">
         <article class="jc rv"><span class="st on">Abiertas</span><h3>Pruebas de acceso</h3><p>¿Quieres jugar en el Mundet? Apúntate a las pruebas de acceso de la temporada 2026–27 y te contamos días y horarios.</p><a class="btn" href="https://forms.gle/MDorZE46wShV5EPX8" target="_blank" rel="noopener">Apuntarme →</a></article>
@@ -1121,7 +1178,7 @@ dialog#ytDlg::backdrop{background:#071533e6;backdrop-filter:blur(6px)}
       <a href="https://www.youtube.com/c/CVAALlarsMundet" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9l5.8 3.1z"/></svg></a>
     </div>
   </div>
-  <div class="wrap legal"><span>© Club Voleibol AA Llars Mundet</span><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><span>Esta web no usa cookies. Los vídeos de YouTube solo se cargan si los abres.</span></div>
+  <div class="wrap legal"><span>© Club Voleibol AA Llars Mundet</span><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a class="ftLng" href="/ca" hreflang="ca" lang="ca">Català</a><span>Esta web no usa cookies. Los vídeos de YouTube solo se cargan si los abres.</span></div>
 </footer>
 
 <script>
@@ -1232,6 +1289,7 @@ if(!RM){
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CRO_PATH=(document.documentElement.lang==='ca'?'/ca':'')+'/cronica/';
 const TEAM={SM:'Sénior masculino',SF:'Sénior femenino',SFA:'Sénior femenino A'};
 const cdate=c=>c.fecha_txt?esc(c.fecha_txt):fdate(c.fecha);
 const fdate=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('es-ES',{weekday:'short',day:'numeric',month:'short'})};
@@ -1250,6 +1308,8 @@ function route(){
   document.title=({cronicas:'Crónicas',resultados:'Resultados',cantera:'Cantera',plantilla:'Plantilla',staff:'Staff',patrocinio:'Patrocinio'}[v]||'Club Voleibol AA Llars Mundet').replace(/^/,v==='inicio'?'CV Mundet · ':'')+(v==='inicio'?'':' · CV Mundet');
 }
 addEventListener('hashchange',route);route();
+const LNG_ALT='/ca';
+const lngSync=()=>document.querySelectorAll('.navLng,.ftLng,.lngM').forEach(a=>a.href=LNG_ALT+location.hash);addEventListener('hashchange',lngSync);lngSync();
 $('#burger').onclick=()=>{const o=$('#hdr').classList.toggle('open');$('#burger').setAttribute('aria-expanded',o)};
 
 /* tiles + logos (static) */
@@ -1335,10 +1395,12 @@ function openArt(id){
   <div class="keys">${c.claves.map(([k,v])=>`<div><b>${esc(v)}</b>${esc(k)}</div>`).join('')}${c.mvp?`<div class="mvp"><b>${esc(c.mvp)}</b>MVP del partido</div>`:''}</div>
   ${c.texto.map(p=>`<p>${esc(p)}</p>`).join('')}
   ${c.anotadores?`<h3 class="aH">Máximos anotadores</h3><div class="bars">${c.anotadores.map(([n,p])=>`<div><span>${esc(n)}</span><i style="--w:${Math.round(p/c.anotadores[0][1]*100)}%"></i><b>${p}</b></div>`).join('')}</div>`:''}
-  ${c.analista?`<div class="an"><div><h3>Lo que funcionó</h3><ul>${c.analista.bien.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h3>Lo que hay que pulir</h3><ul>${c.analista.mejorar.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div><p class="note">Conclusiones del informe del analista del partido.</p>`:''}${c.fuente==='instagram'?'<p class="note">Crónica escrita a partir del post del club en Instagram.</p>':''}</div>`;
+  ${c.analista?`<div class="an"><div><h3>Lo que funcionó</h3><ul>${c.analista.bien.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h3>Lo que hay que pulir</h3><ul>${c.analista.mejorar.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div><p class="note">Conclusiones del informe del analista del partido.</p>`:''}${c.fuente==='instagram'?'<p class="note">Crónica escrita a partir del post del club en Instagram.</p>':''}${(()=>{const u=location.origin+CRO_PATH+c.id;return `<div class="aShare"><b>Compartir esta crónica</b><div><a class="btn wa" href="https://wa.me/?text=${encodeURIComponent(c.titulo+' '+u)}" target="_blank" rel="noopener">WhatsApp</a><button type="button" class="btn o" data-share="${esc(u)}" data-t="${esc(c.titulo)}">Copiar enlace</button><a class="btn o" href="${esc(CRO_PATH+c.id)}">Abrir en su página</a></div></div>`})()}</div>`;
   const d=$('#art');d.showModal();d.scrollTop=0;
 }
 $('#artX').onclick=()=>$('#art').close();
+$('#art').addEventListener('click',e=>{const b=e.target.closest('[data-share]');if(!b)return;const u=b.dataset.share;
+  (navigator.share&&matchMedia('(pointer:coarse)').matches?navigator.share({title:b.dataset.t,url:u}):navigator.clipboard.writeText(u).then(()=>{b.textContent='Enlace copiado'})).catch(()=>{})});
 $('#art').addEventListener('click',e=>{if(e.target.id==='art')e.target.close()});
 document.addEventListener('click',e=>{const g=e.target.closest('[data-ig]');if(g&&DATA){openIG(g.dataset.ig);return}const b=e.target.closest('[data-id]');if(b&&DATA)openArt(b.dataset.id)});
 let IG={};
@@ -1488,7 +1550,25 @@ function fx(){fxQ=false;if(RM)return;const H=innerHeight;
     else el.style.transform=`translate3d(0,${(c*-90).toFixed(1)}px,0) rotate(${(c*-220).toFixed(1)}deg)`;}}
 addEventListener('scroll',()=>{if(!fxQ){fxQ=true;requestAnimationFrame(fx)}},{passive:true});
 addEventListener('resize',fx);addEventListener('hashchange',()=>requestAnimationFrame(fx));fx();
+
+/* familias: categoría por año de nacimiento (temporada que empieza en CAT_BASE) */
+const CAT_BASE=2026;
+const CATS=[[20,null,'Sénior','',['SFB','SMB'],'También el primer equipo masculino (Primera Nacional) y el sénior femenino A (Primera División).'],
+  [19,18,'Júnior','',['JM','JF']],[17,16,'Juvenil','',['JVM','JVF','JVFE','JVME','CJE']],[15,14,'Cadete','',['CDM','CDF','CDFE','CJE']],
+  [13,12,'Infantil','',['INF','PRE']],[11,10,'Alevín','',['ALE','PRE']],[9,8,'Benjamín','',[]]];
+function catFor(y){const a=CAT_BASE-y;for(const c of CATS){if(c[1]===null?a>=c[0]:a<=c[0]&&a>=c[1])return c}return null}
+function famMail(y,cat){const b=`Hola,\n\nMe gustaría recibir información para apuntar a mi hijo/a al club.\n\nNombre del jugador o jugadora:\nAño de nacimiento: ${y}${cat?` (${cat})`:''}\n¿Ha jugado antes a voleibol? ¿Dónde?:\nTeléfono de contacto:\n\nGracias.`;
+  return `mailto:voleibolmundet@gmail.com?subject=${encodeURIComponent('Quiero apuntarme al CV Mundet')}&body=${encodeURIComponent(b)}`}
+function initCat(d){const sel=$('#yearSel');if(!sel||sel.dataset.ok)return;sel.dataset.ok=1;
+  for(let y=CAT_BASE-7;y>=CAT_BASE-25;y--)sel.insertAdjacentHTML('beforeend',`<option value="${y}">${y}${y===CAT_BASE-25?' o antes':''}</option>`);
+  const T={};((d.cantera||{}).equipos||[]).forEach(e=>T[e.id]=e);
+  sel.onchange=()=>{const y=+sel.value,o=$('#catOut');if(!y){o.innerHTML='';return}
+    const c=catFor(y);if(!c||!c[4].length){o.innerHTML=`<div class="cat">${c?c[2]:'Aún es pronto'}<small>Nacidos en ${y}</small></div><p>De momento no tenemos un equipo de esa edad, pero escríbenos: te contamos cuándo puede empezar.</p><a class="btn y" href="${famMail(y,c&&c[2])}">Escribir al club →</a>`;return}
+    const yrs=c[1]===null?`${CAT_BASE-c[0]} o antes`:`${CAT_BASE-c[0]} y ${CAT_BASE-c[1]}`;
+    const tm=c[4].filter(id=>T[id]).map(id=>`<span>${esc(T[id].nombre)} <i>· ${esc(T[id].tipo==='Escolar'?'escolar':T[id].liga)}</i></span>`).join('');
+    o.innerHTML=`<div class="cat">${c[2]}<small>Nacidos en ${yrs}</small></div>${tm?`<div class="catTeams">${tm}</div>`:''}${c[5]?`<p class="note">${c[5]}</p>`:''}<a class="btn y" href="${famMail(y,c[2])}">Quiero apuntarle →</a><p class="note">Orientativo: en las ligas escolares las edades pueden variar un poco. Te lo confirmamos al escribirnos.</p>`}}
 function render(d){
+  try{initCat(d)}catch(e){}
   DATA=d;
   renderSquad(d);
   renderIG(d);

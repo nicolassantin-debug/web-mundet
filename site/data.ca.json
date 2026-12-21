@@ -1,0 +1,3194 @@
+{
+ "nota": "Dades reals del sènior masculí (fulls d’estadística i calendari de lliga a Drive) i cròniques del femení A a partir dels posts del club a Instagram.",
+ "actualizado": "2026-12-20",
+ "equipo": "Sènior masculí",
+ "temporada": {
+  "competicion": "Primera Nacional",
+  "nota_stats": "Mitjanes dels partits amb full d’estadística (jornades 2, 3, 5, 7, 10 i 11).",
+  "numeros": [
+   [
+    "Side-out",
+    "64,9%"
+   ],
+   [
+    "Recepció positiva",
+    "68%"
+   ],
+   [
+    "Blocs per partit",
+    "11,4"
+   ],
+   [
+    "Eficàcia en atac",
+    "28%"
+   ]
+  ],
+  "lideres": [
+   [
+    "Màxim anotador",
+    "Jan Joustra",
+    "104 punts"
+   ],
+   [
+    "Millor atacant",
+    "Nicolau Joustra",
+    "54% d’eficàcia"
+   ],
+   [
+    "Rei del bloc",
+    "Nicolau Joustra",
+    "38 punts de bloc"
+   ],
+   [
+    "Millor receptor",
+    "Miguel Alcañiz",
+    "71% positiva"
+   ],
+   [
+    "Millor defensa",
+    "Sergio Ares",
+    "70% positiva"
+   ],
+   [
+    "Més asos",
+    "Jan Joustra",
+    "9 asos"
+   ]
+  ]
+ },
+ "calendario": [
+  {
+   "j": 1,
+   "fecha": "2026-10-03T16:00",
+   "casa": true,
+   "rival": "Club Voleibol Eivissa",
+   "corto": "Eivissa",
+   "pabellon": "CEM El Carmel",
+   "res": [
+    1,
+    3
+   ],
+   "sets": null,
+   "cronica": "sm-j1",
+   "ig": "sm-j1",
+   "yt": [
+    {
+     "id": "_eDRbI6z5yY",
+     "tipo": "Directe",
+     "dur": "1:26:14",
+     "titulo": "CV Mundet vs CV Eivissa"
+    }
+   ]
+  },
+  {
+   "j": 2,
+   "fecha": "2026-10-11T17:00",
+   "casa": false,
+   "rival": "Hidropres CEVL'H",
+   "corto": "Hidropres L'H",
+   "pabellon": "Poliesportiu Municipal Gornal",
+   "res": [
+    3,
+    2
+   ],
+   "sets": [
+    "27-25",
+    "23-25",
+    "22-25",
+    "25-22",
+    "15-13"
+   ],
+   "cronica": "sm-j2",
+   "ig": "sm-j2",
+   "yt": [
+    {
+     "id": "xwO_w0zTnTw",
+     "tipo": "Partit",
+     "dur": "37:55",
+     "titulo": "Hospitalet vs Mundet / J2"
+    }
+   ]
+  },
+  {
+   "j": 3,
+   "fecha": "2026-10-17T16:00",
+   "casa": true,
+   "rival": "CV Barberà",
+   "corto": "Barberà",
+   "pabellon": "CEM El Carmel",
+   "res": [
+    3,
+    1
+   ],
+   "sets": [
+    "18-25",
+    "25-18",
+    "25-16",
+    "25-14"
+   ],
+   "cronica": "sm-j3",
+   "ig": "sm-j3",
+   "yt": [
+    {
+     "id": "vmt_ldzPI4g",
+     "tipo": "Directe",
+     "dur": "1:25:06",
+     "titulo": "Mundet vs Barberà 1a Nacional"
+    },
+    {
+     "id": "mhVAzsc5GGY",
+     "tipo": "Partit",
+     "dur": "26:49",
+     "titulo": "Mundet vs Barberà | J3"
+    }
+   ]
+  },
+  {
+   "j": 4,
+   "fecha": "2026-10-24T19:00",
+   "casa": false,
+   "rival": "Club Vòlei Olot",
+   "corto": "Vòlei Olot",
+   "pabellon": "CDM Pla de Llacs",
+   "res": [
+    3,
+    1
+   ],
+   "sets": null,
+   "cronica": "sm-j4",
+   "ig": "sm-j4",
+   "yt": [
+    {
+     "id": "JXSwZpW0F2k",
+     "tipo": "Partit",
+     "dur": "29:46",
+     "titulo": "Olot vs Mundet | J4"
+    }
+   ]
+  },
+  {
+   "j": 5,
+   "fecha": "2026-11-01T16:00",
+   "casa": true,
+   "rival": "Vikings Volei Prat",
+   "corto": "Vikings Prat",
+   "pabellon": "CEM El Carmel",
+   "res": [
+    3,
+    1
+   ],
+   "sets": [
+    "25-23",
+    "29-27",
+    "20-25",
+    "25-11"
+   ],
+   "cronica": "sm-j5",
+   "ig": "sm-j5",
+   "yt": [
+    {
+     "id": "86_bv2SP55M",
+     "tipo": "Directe",
+     "dur": "2:36:54",
+     "titulo": "CV Mundet vs Vikings el Prat"
+    }
+   ]
+  },
+  {
+   "j": 6,
+   "fecha": "2026-11-07T18:00",
+   "casa": false,
+   "rival": "CV Sant Martí Paltroneto",
+   "corto": "Sant Martí",
+   "pabellon": "CEM Espronceda",
+   "res": [
+    3,
+    1
+   ],
+   "sets": null,
+   "cronica": "sm-j6",
+   "ig": "sm-j6"
+  },
+  {
+   "j": 7,
+   "fecha": "2026-11-14T16:00",
+   "casa": true,
+   "rival": "Club Natació Sabadell",
+   "corto": "CN Sabadell",
+   "pabellon": "CEM El Carmel",
+   "res": [
+    3,
+    1
+   ],
+   "sets": [
+    "25-18",
+    "25-21",
+    "26-28",
+    "25-20"
+   ],
+   "cronica": "sm-j7",
+   "ig": "sm-j7"
+  },
+  {
+   "j": 8,
+   "fecha": "2026-11-22T14:00",
+   "casa": false,
+   "rival": "Club Vòlei Arcs",
+   "corto": "Vòlei Els Arcs",
+   "pabellon": "Pavelló Club Vòlei Els Arcs",
+   "res": [
+    2,
+    3
+   ],
+   "sets": null,
+   "cronica": "sm-j8",
+   "ig": "sm-j8"
+  },
+  {
+   "j": 9,
+   "fecha": "2026-11-28T16:00",
+   "casa": true,
+   "rival": "Kizuna Vòlei Manresa",
+   "corto": "Kizuna Manresa",
+   "pabellon": "CEM El Carmel",
+   "res": [
+    0,
+    3
+   ],
+   "sets": null,
+   "cronica": "sm-j9",
+   "ig": "sm-j9",
+   "yt": [
+    {
+     "id": "ZpVPlJ4gju0",
+     "tipo": "Directe",
+     "dur": "1:41:09",
+     "titulo": "CV Mundet vs CV Manresa"
+    }
+   ]
+  },
+  {
+   "j": 10,
+   "fecha": "2026-12-06T17:00",
+   "casa": false,
+   "rival": "CV Manacor",
+   "corto": "CV Manacor",
+   "pabellon": "Poliesportiu Na Capellera",
+   "res": [
+    3,
+    0
+   ],
+   "sets": [
+    "25-21",
+    "25-20",
+    "25-20"
+   ],
+   "cronica": "sm-j10",
+   "ig": "sm-j10"
+  },
+  {
+   "j": 11,
+   "fecha": "2026-12-12T16:00",
+   "casa": true,
+   "rival": "CVS Tren de Sóller",
+   "corto": "Tren de Sóller",
+   "pabellon": "CEM El Carmel",
+   "res": [
+    3,
+    0
+   ],
+   "sets": [
+    "25-19",
+    "25-20",
+    "25-18"
+   ],
+   "cronica": "sm-j11",
+   "ig": "sm-j11"
+  },
+  {
+   "j": 12,
+   "fecha": "2026-12-20T16:00",
+   "casa": false,
+   "rival": "Club Voleibol Eivissa",
+   "corto": "Eivissa",
+   "pabellon": "Poliesportiu Des Viver",
+   "res": null,
+   "sets": null,
+   "cronica": null
+  },
+  {
+   "j": 13,
+   "fecha": "2027-01-16T16:00",
+   "casa": true,
+   "rival": "Hidropres CEVL'H",
+   "corto": "Hidropres L'H",
+   "pabellon": "CEM El Carmel",
+   "res": null,
+   "sets": null,
+   "cronica": null
+  },
+  {
+   "j": 14,
+   "fecha": "2027-01-24T13:00",
+   "casa": false,
+   "rival": "CV Barberà",
+   "corto": "Barberà",
+   "pabellon": "IEM Elisa Badía",
+   "res": null,
+   "sets": null,
+   "cronica": null
+  },
+  {
+   "j": 15,
+   "fecha": "2027-01-30T16:00",
+   "casa": true,
+   "rival": "Club Vòlei Olot",
+   "corto": "Vòlei Olot",
+   "pabellon": "CEM El Carmel",
+   "res": null,
+   "sets": null,
+   "cronica": null
+  },
+  {
+   "j": 16,
+   "fecha": "2027-02-07T17:00",
+   "casa": false,
+   "rival": "Vikings Volei Prat",
+   "corto": "Vikings Prat",
+   "pabellon": "Pavelló Julio Méndez",
+   "res": null,
+   "sets": null,
+   "cronica": null
+  },
+  {
+   "j": 17,
+   "fecha": "2027-02-13T16:00",
+   "casa": true,
+   "rival": "CV Sant Martí Paltroneto",
+   "corto": "Sant Martí",
+   "pabellon": "CEM El Carmel",
+   "res": null,
+   "sets": null,
+   "cronica": null
+  },
+  {
+   "j": 18,
+   "fecha": "2027-02-20T14:30",
+   "casa": false,
+   "rival": "Club Natació Sabadell",
+   "corto": "CN Sabadell",
+   "pabellon": "CN Sabadell · Les Naus, pav. 3",
+   "res": null,
+   "sets": null,
+   "cronica": null
+  },
+  {
+   "j": 19,
+   "fecha": "2027-02-27T16:00",
+   "casa": true,
+   "rival": "Club Vòlei Arcs",
+   "corto": "Vòlei Els Arcs",
+   "pabellon": "CEM El Carmel",
+   "res": null,
+   "sets": null,
+   "cronica": null
+  },
+  {
+   "j": 20,
+   "fecha": "2027-03-06T16:00",
+   "casa": false,
+   "rival": "Kizuna Vòlei Manresa",
+   "corto": "Kizuna Manresa",
+   "pabellon": "Ateneu Les Bases",
+   "res": null,
+   "sets": null,
+   "cronica": null
+  },
+  {
+   "j": 21,
+   "fecha": "2027-03-13T16:00",
+   "casa": true,
+   "rival": "CV Manacor",
+   "corto": "CV Manacor",
+   "pabellon": "CEM El Carmel",
+   "res": null,
+   "sets": null,
+   "cronica": null
+  },
+  {
+   "j": 22,
+   "fecha": "2027-03-20T19:15",
+   "casa": false,
+   "rival": "CVS Tren de Sóller",
+   "corto": "Tren de Sóller",
+   "pabellon": "Poliesportiu Son Angelats",
+   "res": null,
+   "sets": null,
+   "cronica": null
+  }
+ ],
+ "cronicas": [
+  {
+   "id": "sm-j11",
+   "fecha": "2026-12-12",
+   "jornada": "Jornada 11",
+   "rival": "CVS Tren de Sóller",
+   "local": true,
+   "marcador": [
+    3,
+    0
+   ],
+   "sets": [
+    "25-19",
+    "25-20",
+    "25-18"
+   ],
+   "foto": "img/ig/sm-j11-foto.jpg",
+   "titulo": "Un mur al Carmel: 3–0 al Tren de Sóller",
+   "entradilla": "Dotze punts de bloc, la millor recepció del curs i només 57 punts cedits. Mundet tanca la primera volta amb la seva vuitena victòria.",
+   "texto": [
+    "El sènior masculí va acomiadar la primera volta a casa amb un partit molt seriós contra el CVS Tren de Sóller: 3–0 (25-19, 25-20, 25-18) i 75 punts a 57. Va ser la segona victòria seguida sense cedir cap set, després de la de Manacor.",
+    "La base va ser la recepció. L’equip va rebre en positiu el 72% dels serveis del rival, cinc punts per sobre de la seva mitjana, i Miguel Alcañiz va signar un partit gairebé perfecte a la línia de passada: 92% positiva en 25 recepcions. Amb la pilota a la mà del col·locador, el side-out va arribar al 66%.",
+    "A dalt va manar Nicolau Joustra. El central va acabar amb 15 punts, 7 en atac amb un 54% d’eficàcia i ni més ni menys que 8 blocs, la meitat dels 12 que va sumar l’equip. Jan Joustra (14 punts i 2 asos) i Leo Oreo (10) van completar el trio de davant, i Sergio Ares va aportar 8 punts sense cap error en atac.",
+    "L’únic ensurt va arribar al primer set, quan el Tren de Sóller va encadenar sis punts seguits per passar del 6-4 al 6-10. Mundet no es va descompondre: després dels seus propis errors va recuperar el servei el 74% de les vegades, i el set va acabar 25-19.",
+    "Des del servei també es va notar el pas endavant: 50% de break, per sobre de la mitjana del curs, amb 4 asos i 8 errors en 74 serveis. I l’equip va baixar a 24 errors propis, per sota dels 28 que feia de mitjana."
+   ],
+   "claves": [
+    [
+     "Punts de bloc",
+     "12"
+    ],
+    [
+     "Recepció positiva",
+     "72%"
+    ],
+    [
+     "Break servint",
+     "50%"
+    ],
+    [
+     "Eficàcia en atac",
+     "31%"
+    ]
+   ],
+   "mvp": "Nicolau Joustra",
+   "anotadores": [
+    [
+     "Nicolau Joustra",
+     15
+    ],
+    [
+     "Jan Joustra",
+     14
+    ],
+    [
+     "Leo Oreo",
+     10
+    ],
+    [
+     "Sergio Ares",
+     8
+    ]
+   ],
+   "analista": {
+    "bien": [
+     "El bloc continua sent una arma diferencial a la categoria.",
+     "La recepció sosté el joc: amb bona passada, gairebé la meitat de les col·locacions acaben en punt.",
+     "El servei en potència rendeix: amb ell es va guanyar el 65% dels punts, davant del 45% del flotant."
+    ],
+    "mejorar": [
+     "Tallar abans les ratxes en contra, demanant el temps mort a la segona o tercera pilota perduda.",
+     "El contraatac baixa al 19% d’eficàcia: cal castigar més la segona oportunitat.",
+     "Recuperar el percentatge d’assistència (36%, per sota del 42% de mitjana) buscant més el central, la col·locació que més acaba en punt."
+    ]
+   },
+   "equipo": "SM"
+  },
+  {
+   "id": "sf-monjos",
+   "equipo": "SF",
+   "fecha": "2026-12-12T18:00",
+   "fecha_txt": "cap de setmana del 12–13 des",
+   "jornada": "Equip A · 1a Divisió",
+   "rival": "CV Monjos",
+   "local": true,
+   "marcador": [
+    1,
+    3
+   ],
+   "sets": [],
+   "foto": "img/ig/sf-monjos-foto.jpg",
+   "titulo": "Tarda irregular contra el Monjos",
+   "entradilla": "El femení A cau 1–3 a casa en un partit d’alts i baixos, amb el K1 com a gran assignatura pendent.",
+   "texto": [
+    "El Monjos es va endur els tres punts de la pista de Mundet en un partit molt irregular de les locals. La fase de K1, la recepció i el primer atac, va ser la que més se’n va ressentir i la que va impedir a l’equip sostenir el seu joc.",
+    "És la segona derrota seguida després de la de Lleida i l’any es tanca amb un balanç de cinc victòries i cinc derrotes. El missatge del vestidor és clar: continuar treballant per assolir els objectius de la temporada."
+   ],
+   "claves": [
+    [
+     "Sets",
+     "1–3"
+    ],
+    [
+     "Balanç",
+     "5V–5D"
+    ],
+    [
+     "Derrotes seguides",
+     "2"
+    ]
+   ],
+   "fuente": "instagram"
+  },
+  {
+   "id": "sm-j10",
+   "fecha": "2026-12-06",
+   "jornada": "Jornada 10",
+   "rival": "CV Manacor",
+   "local": false,
+   "marcador": [
+    3,
+    0
+   ],
+   "sets": [
+    "25-21",
+    "25-20",
+    "25-20"
+   ],
+   "foto": "img/ig/sm-j10-foto.jpg",
+   "titulo": "Mallorca sense despentinar-se: 3–0 a Manacor",
+   "entradilla": "Només 17 errors propis, el mínim de la temporada, i la millor eficàcia en atac del curs per guanyar a fora sense cedir cap set.",
+   "texto": [
+    "Victòria d’ofici a Na Capellera. Mundet va guanyar 0–3 el CV Manacor (21-25, 20-25, 20-25) en un partit que s’explica per la netedat: 17 errors propis, gairebé la meitat que la seva mitjana fins aleshores (30,6), davant de 33 punts regalats pel rival, onze per set.",
+    "En atac l’equip va donar la seva millor versió del curs fins aquell dia: 37% d’eficàcia, amb 28 punts i només 5 errors o blocs en 62 atacs. Jan Joustra va ser el màxim anotador amb 15 punts, i Richard l’atacant més eficaç (47%, 8 punts en 15 atacs).",
+    "No va ser una tarda fàcil en recepció: 55% positiva, amb la zona 5 com a focus de problemes. Tot i així, el side-out va arribar al 74% perquè la primera pilota es va tancar bé: el 46% de les recepcions que van acabar en atac es van convertir en punt directe.",
+    "El bloc va tornar a sumar (10 punts, 6 de Nicolau Joustra) i des del servei va destacar Leo Oreo, amb 2 asos i un sol error en 12 serveis. La millor fase del partit va arribar amb una rotació que va deixar un parcial de 15-9 i un 90% de side-out."
+   ],
+   "claves": [
+    [
+     "Errors propis",
+     "17"
+    ],
+    [
+     "Eficàcia en atac",
+     "37%"
+    ],
+    [
+     "Side-out",
+     "74%"
+    ],
+    [
+     "Punts regalats pel rival",
+     "33"
+    ]
+   ],
+   "mvp": "Jan Joustra",
+   "anotadores": [
+    [
+     "Jan Joustra",
+     15
+    ],
+    [
+     "Richard",
+     9
+    ],
+    [
+     "Nicolau Joustra",
+     9
+    ],
+    [
+     "Leo Oreo",
+     5
+    ]
+   ],
+   "analista": {
+    "bien": [
+     "Partit molt net: el balanç d’errors no forçats va ser de +18.",
+     "Side-out de primera pilota molt sòlid.",
+     "El bloc continua sumant punts."
+    ],
+    "mejorar": [
+     "Els finals de set: a partir del 20 només es va guanyar el 42% dels punts.",
+     "La recepció negativa surt cara: uns 5 punts perduts només per la qualitat de la passada.",
+     "Repartir el joc als moments calents, que avui van anar gairebé sempre a la mateixa mà."
+    ]
+   },
+   "equipo": "SM"
+  },
+  {
+   "id": "sm-j9",
+   "equipo": "SM",
+   "fecha": "2026-11-28",
+   "jornada": "Jornada 9",
+   "rival": "Kizuna Vòlei Manresa",
+   "local": true,
+   "marcador": [
+    0,
+    3
+   ],
+   "sets": [],
+   "foto": "img/ig/sm-j9-foto.jpg",
+   "titulo": "Les lesions passen factura contra el Manresa",
+   "entradilla": "Segona derrota seguida del sènior masculí, que no va trobar la manera de ficar-se al partit al Carmel.",
+   "texto": [
+    "Un inici molt fluix en recepció al primer set va condicionar tot el que va venir després. L’equip va aconseguir estabilitzar-se, però mai no va arribar a treure el cap per girar el partit.",
+    "Les lesions estan marcant molt la dinàmica del grup. Tot i així, la feina de les primeres jornades manté Mundet en una posició de la classificació que dona tranquil·litat per continuar confiant en el camí."
+   ],
+   "claves": [
+    [
+     "Sets",
+     "0–3"
+    ],
+    [
+     "Balanç",
+     "6V–3D"
+    ],
+    [
+     "Ratxa",
+     "2 derrotes"
+    ]
+   ],
+   "fuente": "instagram",
+   "mini": true
+  },
+  {
+   "id": "sf-lleida",
+   "equipo": "SF",
+   "fecha": "2026-11-28T18:00",
+   "fecha_txt": "cap de setmana del 28–29 nov",
+   "jornada": "Equip A · 1a Divisió",
+   "rival": "Cecell Lleida",
+   "local": true,
+   "marcador": [
+    0,
+    3
+   ],
+   "sets": [
+    "23-25",
+    "24-26",
+    "26-28"
+   ],
+   "foto": "img/ig/sf-lleida-foto.jpg",
+   "titulo": "Les líders pateixen a Mundet",
+   "entradilla": "Derrota 0–3 contra el Cecell Lleida, invicte, en un partit en què els tres sets es van decidir per dos punts.",
+   "texto": [
+    "El femení A va plantar cara a les primeres classificades, encara invictes, en un partit molt disputat. Cap set es va escapar per més de dos punts: 23–25, 24–26 i 26–28.",
+    "El resultat talla una ratxa de cinc victòries seguides, però el club destaca la feina que hi ha darrere i el gran paper de les jugadores. L’objectiu, continuar sumant a les properes jornades."
+   ],
+   "claves": [
+    [
+     "Sets",
+     "0–3"
+    ],
+    [
+     "Punts",
+     "73–79"
+    ],
+    [
+     "Balanç",
+     "5V–4D"
+    ]
+   ],
+   "fuente": "instagram"
+  },
+  {
+   "id": "sm-j8",
+   "equipo": "SM",
+   "fecha": "2026-11-22",
+   "jornada": "Jornada 8",
+   "rival": "Club Vòlei Arcs",
+   "local": false,
+   "marcador": [
+    2,
+    3
+   ],
+   "sets": [],
+   "foto": "img/ig/sm-j8-foto.jpg",
+   "titulo": "Ensopegada al tie-break d’Els Arcs",
+   "entradilla": "Derrota 2–3 en un mal dia, amb baixes, lesions i poca intensitat des de l’inici.",
+   "texto": [
+    "El sènior masculí va caure al cinquè set en un partit en què mai no va trobar la seva millor versió. Les baixes i les lesions es van notar, igual que la falta d’intensitat i concentració des del primer punt.",
+    "El club ho resumeix com un petit contratemps en un camí llarg: toca refer-se, revisar els errors i mirar endavant."
+   ],
+   "claves": [
+    [
+     "Sets",
+     "2–3"
+    ],
+    [
+     "Balanç",
+     "6V–2D"
+    ],
+    [
+     "Punt sumat",
+     "1"
+    ]
+   ],
+   "fuente": "instagram",
+   "mini": true
+  },
+  {
+   "id": "sf-arcs",
+   "equipo": "SF",
+   "fecha": "2026-11-22T18:00",
+   "fecha_txt": "cap de setmana del 21–22 nov",
+   "jornada": "Equip A · 1a Divisió",
+   "rival": "Volei Els Arcs",
+   "local": true,
+   "marcador": [
+    3,
+    1
+   ],
+   "sets": [],
+   "foto": "img/ig/sf-arcs-foto.jpg",
+   "titulo": "Cinquena victòria seguida",
+   "entradilla": "El femení A guanya 3–1 el Volei Els Arcs i arriba llançat al duel contra les líders.",
+   "texto": [
+    "Mundet va començar amb el marcador clarament a favor i va dominar els dos primers sets. Al tercer les visitants van saber apretar i van allargar el partit, però l’equip el va resoldre al quart.",
+    "Són cinc victòries seguides, i a més la revenja del 3–0 encaixat a Els Arcs a l’inici de la temporada. El següent rival: el Cecell Lleida, líder invicte."
+   ],
+   "claves": [
+    [
+     "Sets",
+     "3–1"
+    ],
+    [
+     "Victòries seguides",
+     "5"
+    ],
+    [
+     "Balanç",
+     "5V–3D"
+    ]
+   ],
+   "fuente": "instagram"
+  },
+  {
+   "id": "sm-j7",
+   "fecha": "2026-11-14",
+   "jornada": "Jornada 7",
+   "rival": "Club Natació Sabadell",
+   "local": true,
+   "marcador": [
+    3,
+    1
+   ],
+   "sets": [
+    "25-18",
+    "25-21",
+    "26-28",
+    "25-20"
+   ],
+   "foto": "img/ig/sm-j7-foto.jpg",
+   "titulo": "17 blocs per frenar el CN Sabadell",
+   "entradilla": "Rècord de bloc de la temporada i el millor break del curs. El tercer set es va escapar 26-28, però Mundet el va tancar al quart.",
+   "texto": [
+    "El CN Sabadell es va trobar amb un mur al Carmel. Mundet va guanyar 3–1 (25-18, 25-21, 26-28, 25-20) amb 17 punts de bloc, la xifra més alta de la temporada, i un 53% de break servint, també el millor registre del curs.",
+    "Nicolau Joustra va tornar a ser el jugador més determinant: 18 punts, 12 d’ells en atac amb un 63% d’eficàcia, i 6 blocs. Jan Joustra en va sumar 15 i Dario Sanchez 13, mentre que Sergio Ares va ser el millor des del servei, amb 2 asos.",
+    "Els dos primers sets van ser de domini local. Al tercer el Sabadell va apretar en recepció, el side-out de Mundet va baixar (55% en el global del partit) i el set se’n va anar 26-28 en un final ajustat.",
+    "La reacció va arribar des del servei i el bloc: al quart set l’equip va tornar a pressionar el rival i el va tancar 25-20. Queda com a deures una xifra alta d’errors propis (42), en un partit llarg de 188 punts."
+   ],
+   "claves": [
+    [
+     "Punts de bloc",
+     "17"
+    ],
+    [
+     "Break servint",
+     "53%"
+    ],
+    [
+     "Recepció positiva",
+     "70%"
+    ],
+    [
+     "Errors propis",
+     "42"
+    ]
+   ],
+   "mvp": "Nicolau Joustra",
+   "anotadores": [
+    [
+     "Nicolau Joustra",
+     18
+    ],
+    [
+     "Jan Joustra",
+     15
+    ],
+    [
+     "Dario Sanchez",
+     13
+    ],
+    [
+     "Sergio Ares",
+     9
+    ]
+   ],
+   "analista": {
+    "bien": [
+     "Bloc diferencial: 17 punts.",
+     "Un servei que pressiona: quan el rival va rebre malament, Mundet va guanyar el 67% d’aquells punts.",
+     "Nicolau converteix gairebé tres de cada quatre pilotes que li arriben."
+    ],
+    "mejorar": [
+     "Donar més pilotes al central, que només va rebre el 13% de les col·locacions.",
+     "La recepció negativa surt cara: amb mala passada, el side-out cau al 33%.",
+     "Preparar millor els temps morts perquè de debò tallin les ratxes."
+    ]
+   },
+   "equipo": "SM"
+  },
+  {
+   "id": "sf-vilassar",
+   "equipo": "SF",
+   "fecha": "2026-11-14T18:00",
+   "fecha_txt": "cap de setmana del 14–15 nov",
+   "jornada": "Equip A · 1a Divisió",
+   "rival": "Vòlei Vilassar",
+   "local": true,
+   "marcador": [
+    3,
+    0
+   ],
+   "sets": [],
+   "foto": "img/ig/sf-vilassar-foto.jpg",
+   "titulo": "Partit controlat i llocs de promoció",
+   "entradilla": "Victòria 3–0 contra el Vòlei Vilassar, la quarta seguida, que posa l’equip en zona de promoció.",
+   "texto": [
+    "El femení A va signar un partit molt controlat contra el Vilassar i no va concedir cap set.",
+    "Els tres punts col·loquen l’equip en llocs de promoció i allarguen la ratxa a quatre victòries consecutives. La consigna: mantenir aquest nivell als partits que vénen."
+   ],
+   "claves": [
+    [
+     "Sets",
+     "3–0"
+    ],
+    [
+     "Victòries seguides",
+     "4"
+    ],
+    [
+     "Balanç",
+     "4V–3D"
+    ]
+   ],
+   "fuente": "instagram"
+  },
+  {
+   "id": "sm-j6",
+   "equipo": "SM",
+   "fecha": "2026-11-07",
+   "jornada": "Jornada 6",
+   "rival": "CV Sant Martí Paltroneto",
+   "local": false,
+   "marcador": [
+    3,
+    1
+   ],
+   "sets": [],
+   "foto": "img/ig/sm-j6-foto.jpg",
+   "titulo": "Derbi de ciutat amb tres punts",
+   "entradilla": "Victòria 3–1 a fora contra el Sant Martí Paltroneto al derbi barceloní de la categoria.",
+   "texto": [
+    "Partit molt lluitat pels dos equips, en què Mundet va controlar el joc des de l’inici fins al xiulet final.",
+    "Les petites desconnexions continuen fent grans els rivals i van complicar finals de set que estaven encarrilats, però l’equip creix als moments decisius. Tres punts molt importants per apropar-se al primer objectiu de la temporada."
+   ],
+   "claves": [
+    [
+     "Sets",
+     "3–1"
+    ],
+    [
+     "Balanç",
+     "5V–1D"
+    ],
+    [
+     "Ratxa",
+     "5 victòries"
+    ]
+   ],
+   "fuente": "instagram",
+   "mini": true
+  },
+  {
+   "id": "sf-barbera",
+   "equipo": "SF",
+   "fecha": "2026-11-07T18:00",
+   "fecha_txt": "cap de setmana del 7–8 nov",
+   "jornada": "Equip A · 1a Divisió",
+   "rival": "CV Barberà",
+   "local": true,
+   "marcador": [
+    3,
+    1
+   ],
+   "sets": [],
+   "foto": "img/ig/sf-barbera-foto.jpg",
+   "titulo": "La bona dinàmica continua",
+   "entradilla": "El femení A guanya 3–1 el CV Barberà i suma la seva tercera victòria seguida.",
+   "texto": [
+    "Victòria 3–1 que confirma la bona dinàmica de l’equip: cada setmana el grup és més a prop del resultat que busca.",
+    "Més enllà del marcador, es nota la millora a nivell d’equip respecte a l’inici de la temporada."
+   ],
+   "claves": [
+    [
+     "Sets",
+     "3–1"
+    ],
+    [
+     "Victòries seguides",
+     "3"
+    ],
+    [
+     "Balanç",
+     "3V–3D"
+    ]
+   ],
+   "fuente": "instagram"
+  },
+  {
+   "id": "sm-j5",
+   "fecha": "2026-11-01",
+   "jornada": "Jornada 5",
+   "rival": "Vikings Volei Prat",
+   "local": true,
+   "marcador": [
+    3,
+    1
+   ],
+   "sets": [
+    "25-23",
+    "29-27",
+    "20-25",
+    "25-11"
+   ],
+   "foto": "img/ig/sm-j5-foto.jpg",
+   "titulo": "Nicolau Joustra, 10 blocs contra els Vikings",
+   "entradilla": "Un 29-27 d’infart al segon set i un 25-11 final per tancar el partit. El central va signar 22 punts.",
+   "texto": [
+    "Partit de dues cares contra el Vikings Volei Prat, resolt 3–1 (25-23, 29-27, 20-25, 25-11). Els dos primers sets es van decidir a l’últim sospir, el segon després d’un llarg intercanvi de pilotes de set que va acabar 29-27.",
+    "La figura va ser Nicolau Joustra: 22 punts, 12 en atac amb un 65% d’eficàcia i 10 blocs, més de la meitat dels 16 de l’equip. Jan Joustra (16) i Sergio Ares (14) el van acompanyar en atac, i Richard va sostenir la recepció amb un 87% positiva en 39 pilotes.",
+    "Després del 2-0 l’atac va perdre espurna: l’eficàcia va baixar del 32% dels dos primers sets al 14% a partir del tercer, i el Prat es va endur el set 20-25. Al quart Mundet va apretar des del servei (47% de break al partit) i no va donar opció: 25-11."
+   ],
+   "claves": [
+    [
+     "Punts de bloc",
+     "16"
+    ],
+    [
+     "Recepció positiva",
+     "73%"
+    ],
+    [
+     "Break servint",
+     "47%"
+    ],
+    [
+     "Eficàcia en atac",
+     "24%"
+    ]
+   ],
+   "mvp": "Nicolau Joustra",
+   "anotadores": [
+    [
+     "Nicolau Joustra",
+     22
+    ],
+    [
+     "Jan Joustra",
+     16
+    ],
+    [
+     "Sergio Ares",
+     14
+    ],
+    [
+     "Richard",
+     7
+    ]
+   ],
+   "analista": {
+    "bien": [
+     "Richard sosté la recepció (87% positiva).",
+     "El bloc suma: 16 punts.",
+     "Nicolau rendeix molt quan li arriba la pilota."
+    ],
+    "mejorar": [
+     "La baixada de la segona meitat del partit: revisar atacs amb fatiga acumulada.",
+     "Repartir més el joc perquè el bloc rival no es tanqui sobre el mateix atacant.",
+     "Mesurar el servei per com rep el rival, no només pels asos."
+    ]
+   },
+   "equipo": "SM"
+  },
+  {
+   "id": "sf-esplugues",
+   "equipo": "SF",
+   "fecha": "2026-11-01T18:00",
+   "fecha_txt": "cap de setmana del 31 oct–1 nov",
+   "jornada": "Equip A · 1a Divisió",
+   "rival": "CV Esplugues",
+   "local": false,
+   "marcador": [
+    3,
+    2
+   ],
+   "sets": [],
+   "foto": "img/ig/sf-esplugues-foto.jpg",
+   "titulo": "Remuntada a Esplugues",
+   "entradilla": "De 2–0 en contra a 3–2: el femení A gira un partit molt exigent fora de casa.",
+   "texto": [
+    "El CV Esplugues va guanyar els dos primers sets i va posar el partit molt costa amunt. L’equip no es va rendir, va igualar el marcador i es va endur el tie-break.",
+    "És la segona victòria seguida i, segons el club, la dinàmica que cal per assolir l’objectiu d’entrar al grup de promoció."
+   ],
+   "claves": [
+    [
+     "Sets",
+     "3–2"
+    ],
+    [
+     "Remuntada",
+     "des de 0–2"
+    ],
+    [
+     "Balanç",
+     "2V–3D"
+    ]
+   ],
+   "fuente": "instagram"
+  },
+  {
+   "id": "sm-j4",
+   "equipo": "SM",
+   "fecha": "2026-10-24",
+   "jornada": "Jornada 4",
+   "rival": "Club Vòlei Olot",
+   "local": false,
+   "marcador": [
+    3,
+    1
+   ],
+   "sets": [],
+   "foto": "img/ig/sm-j4-foto.jpg",
+   "titulo": "Remuntada i tres punts a Olot",
+   "entradilla": "Després de cedir el primer set per la mínima, el servei i el bloc-defensa van donar a Mundet el control del partit.",
+   "texto": [
+    "Desplaçament difícil i un rival que va posar l’equip contra les cordes al principi. Mundet va tornar a sortir adormit i va deixar escapar un avantatge molt còmode al primer set, que va acabar perdent per la mínima.",
+    "A partir del segon set el servei va ser molt més contundent, el bloc i la defensa es van sentir còmodes i l’equip va imposar el seu ritme per tancar el partit sense patir."
+   ],
+   "claves": [
+    [
+     "Sets",
+     "3–1"
+    ],
+    [
+     "Balanç",
+     "3V–1D"
+    ],
+    [
+     "Ratxa",
+     "3 victòries"
+    ]
+   ],
+   "fuente": "instagram",
+   "mini": true
+  },
+  {
+   "id": "sf-santesteve",
+   "equipo": "SF",
+   "fecha": "2026-10-24T18:00",
+   "fecha_txt": "cap de setmana del 24–25 oct",
+   "jornada": "Equip A · 1a Divisió",
+   "rival": "Fakoy Sant Esteve",
+   "local": true,
+   "marcador": [
+    3,
+    0
+   ],
+   "sets": [],
+   "foto": "img/ig/sf-santesteve-foto.jpg",
+   "titulo": "Primera victòria de la temporada",
+   "entradilla": "El femení A estrena el seu casiller amb un 3–0 contra el Fakoy Sant Esteve.",
+   "texto": [
+    "Després d’un inici complicat va arribar una primera victòria merescuda, sense cedir cap set.",
+    "Els primers punts a la classificació serveixen per agafar confiança. Toca continuar treballant perquè n’arribin més."
+   ],
+   "claves": [
+    [
+     "Sets",
+     "3–0"
+    ],
+    [
+     "Primera victòria",
+     "✓"
+    ],
+    [
+     "Balanç",
+     "1V–3D"
+    ]
+   ],
+   "fuente": "instagram"
+  },
+  {
+   "id": "sm-j3",
+   "fecha": "2026-10-17",
+   "jornada": "Jornada 3",
+   "rival": "CV Barberà",
+   "local": true,
+   "marcador": [
+    3,
+    1
+   ],
+   "sets": [
+    "18-25",
+    "25-18",
+    "25-16",
+    "25-14"
+   ],
+   "foto": "img/ig/sm-j3-foto.jpg",
+   "titulo": "Remuntada d’autoritat contra el Barberà",
+   "entradilla": "Un 0-4 de sortida i un primer set perdut. Després, tres sets de domini amb el millor side-out de la temporada.",
+   "texto": [
+    "L’estrena a casa a la lliga va començar torta: 0-4 de sortida i primer set per al CV Barberà (18-25). A partir d’aquí Mundet va canviar el partit i va guanyar els tres següents amb claredat: 25-18, 25-16 i 25-14.",
+    "La clau va ser la recepció i la primera pilota. L’equip va rebre en positiu el 75% dels serveis i va convertir en punt directe el 58% de les recepcions que van acabar en atac. El side-out va arribar al 76%, el millor del curs.",
+    "Jan Joustra va ser l’home del partit: 20 punts (15 en atac, 2 blocs i 3 asos) i un 87% de recepció positiva. Sergio Ares en va sumar 11 amb un 45% d’eficàcia i Nicolau Joustra va atacar amb un 55%. A la direcció, Nicolas Santin va repartir 30 assistències amb un 47% d’encert.",
+    "Respecte a l’Hospitalet, l’equip va millorar en 9 d’11 indicadors i va baixar de 41 a 30 errors propis."
+   ],
+   "claves": [
+    [
+     "Side-out",
+     "76%"
+    ],
+    [
+     "Recepció positiva",
+     "75%"
+    ],
+    [
+     "Eficàcia en atac",
+     "33%"
+    ],
+    [
+     "Asos",
+     "5"
+    ]
+   ],
+   "mvp": "Jan Joustra",
+   "anotadores": [
+    [
+     "Jan Joustra",
+     20
+    ],
+    [
+     "Sergio Ares",
+     11
+    ],
+    [
+     "Nicolau Joustra",
+     10
+    ],
+    [
+     "Vidal Martinez",
+     9
+    ]
+   ],
+   "analista": {
+    "bien": [
+     "Side-out de primera pilota molt sòlid (58%).",
+     "Jan Joustra sosté la recepció.",
+     "La set és la pilota més rendible: 80% d’eficàcia."
+    ],
+    "mejorar": [
+     "El contraatac no castiga: 15% d’eficàcia davant del 48% després de recepció.",
+     "Tenir una sortida segura preparada per tallar les ratxes en contra.",
+     "Revisar la pilota alta, la menys rendible del partit."
+    ]
+   },
+   "equipo": "SM"
+  },
+  {
+   "id": "sf-monjos-ida",
+   "equipo": "SF",
+   "fecha": "2026-10-17T18:00",
+   "fecha_txt": "cap de setmana del 17–18 oct",
+   "jornada": "Equip A · 1a Divisió",
+   "rival": "CV Monjos",
+   "local": false,
+   "marcador": [
+    0,
+    3
+   ],
+   "sets": [],
+   "foto": "img/ig/sf-monjos-ida-foto.jpg",
+   "titulo": "Mal inici a Monjos",
+   "entradilla": "Derrota 3–0 a la pista del CV Monjos.",
+   "texto": [
+    "L’equip va començar molt malament i no va aconseguir entrar al partit, tot i que va saber veure què fallava.",
+    "Hi ha molta feina per endavant, però els ànims continuen amunt."
+   ],
+   "claves": [
+    [
+     "Sets",
+     "0–3"
+    ],
+    [
+     "Balanç",
+     "0V–3D"
+    ]
+   ],
+   "fuente": "instagram"
+  },
+  {
+   "id": "sm-j2",
+   "fecha": "2026-10-11",
+   "jornada": "Jornada 2",
+   "rival": "Hidropres CEVL'H",
+   "local": false,
+   "marcador": [
+    3,
+    2
+   ],
+   "sets": [
+    "27-25",
+    "23-25",
+    "22-25",
+    "25-22",
+    "15-13"
+   ],
+   "foto": "img/ig/sm-j2-foto.jpg",
+   "titulo": "Primera victòria, al tie-break a l’Hospitalet",
+   "entradilla": "Per sota 1–2, Mundet va aixecar el partit al Gornal. 112 a 110 en punts: el triomf més ajustat possible.",
+   "texto": [
+    "La primera victòria de la temporada va arribar pel camí més dur. Després de guanyar el primer set 27-25, Mundet va perdre els dos següents (23-25 i 22-25) i es va veure contra les cordes. Va remuntar amb un 25-22 i va tancar el tie-break 15-13. En punts, 112 a 110.",
+    "Jan Joustra va ser el màxim anotador amb 22 punts (18 en atac, 2 blocs i 2 asos). Nicolau Joustra va ser l’atacant més eficaç, amb un 44%, i un dels pilars del bloc: 6 dels 16 punts de l’equip a la xarxa. Richard va aguantar la recepció amb un 80% positiva en 25 pilotes.",
+    "No va ser un partit brillant en atac (22% d’eficàcia, amb 23 errors o blocs), però el bloc i la paciència van sostenir l’equip: el rival va cometre 41 errors, 14 més que Mundet en errors no forçats."
+   ],
+   "claves": [
+    [
+     "Punts de bloc",
+     "16"
+    ],
+    [
+     "Recepció positiva",
+     "60%"
+    ],
+    [
+     "Side-out",
+     "62%"
+    ],
+    [
+     "Eficàcia en atac",
+     "22%"
+    ]
+   ],
+   "mvp": "Jan Joustra",
+   "anotadores": [
+    [
+     "Jan Joustra",
+     22
+    ],
+    [
+     "Nicolau Joustra",
+     16
+    ],
+    [
+     "Richard",
+     11
+    ],
+    [
+     "Sergio Ares",
+     9
+    ]
+   ],
+   "analista": {
+    "bien": [
+     "Bloc: 16 punts.",
+     "Amb bona recepció, el 64% de les col·locacions va acabar en punt.",
+     "La set, la pilota més rendible (75%)."
+    ],
+    "mejorar": [
+     "La baixada a la segona meitat del partit: l’eficàcia d’atac va caure del 38% al 12%.",
+     "Repartir més el joc entre atacants.",
+     "Revisar la pipe, la pilota menys rendible."
+    ]
+   },
+   "equipo": "SM"
+  },
+  {
+   "id": "sf-lleida-ida",
+   "equipo": "SF",
+   "fecha": "2026-10-10T18:00",
+   "fecha_txt": "principis d’octubre",
+   "jornada": "Equip A · 1a Divisió",
+   "rival": "Cecell Lleida",
+   "local": false,
+   "marcador": [
+    1,
+    3
+   ],
+   "sets": [],
+   "foto": "img/ig/sf-lleida-ida-foto.jpg",
+   "titulo": "Un rival superior a Lleida",
+   "entradilla": "El femení A cau 3–1 contra el Cecell Lleida, que va imposar el seu ritme.",
+   "texto": [
+    "Partit complicat contra un rival superior que va marcar el ritme. Mundet va arrencar un set, però no va saber aprofitar els moments més baixos de les locals per ficar-se de debò al partit.",
+    "Toca continuar treballant i aprendre dels errors per millorar."
+   ],
+   "claves": [
+    [
+     "Sets",
+     "1–3"
+    ]
+   ],
+   "fuente": "instagram"
+  },
+  {
+   "id": "sf-arcs-ida",
+   "equipo": "SF",
+   "fecha": "2026-10-10T17:00",
+   "fecha_txt": "principis d’octubre",
+   "jornada": "Equip A · 1a Divisió",
+   "rival": "Volei Els Arcs",
+   "local": false,
+   "marcador": [
+    0,
+    3
+   ],
+   "sets": [],
+   "foto": "img/ig/sf-arcs-ida-foto.jpg",
+   "titulo": "Ensopegada a Els Arcs",
+   "entradilla": "Derrota 3–0 en un partit fluix del femení A.",
+   "texto": [
+    "Va faltar controlar l’error i apretar amb el servei, com exigeix la categoria.",
+    "Un inici de temporada amb dificultats: toca analitzar què falla, treballar-ho i fer un pas endavant."
+   ],
+   "claves": [
+    [
+     "Sets",
+     "0–3"
+    ]
+   ],
+   "fuente": "instagram"
+  },
+  {
+   "id": "sm-j1",
+   "equipo": "SM",
+   "fecha": "2026-10-03",
+   "jornada": "Jornada 1",
+   "rival": "Club Voleibol Eivissa",
+   "local": true,
+   "marcador": [
+    1,
+    3
+   ],
+   "sets": [],
+   "foto": "img/ig/sm-j1-foto.jpg",
+   "titulo": "Un debut amb gust de poc",
+   "entradilla": "Tornada a Primera Nacional amb derrota 1–3 contra un Eivissa amb jugadors de molta experiència i qualitat.",
+   "texto": [
+    "Bon partit del primer equip, tot i que amb moltes fases del joc per millorar. Mundet va anar per davant a tots els sets i va tenir opcions d’endur-se el premi.",
+    "La bona defensa i l’experiència del rival, sumades als errors propis, van decantar la balança cap a l’equip visitant. No va ser el millor inici possible del retorn a la categoria, però el missatge va ser clar: continuar treballant."
+   ],
+   "claves": [
+    [
+     "Sets",
+     "1–3"
+    ],
+    [
+     "Balanç",
+     "0V–1D"
+    ],
+    [
+     "Categoria",
+     "1a Nacional"
+    ]
+   ],
+   "fuente": "instagram",
+   "mini": true
+  }
+ ],
+ "cantera": {
+  "nota": "Resultats dels equips de base extrets dels posts setmanals del club a Instagram (text i cartells). Sense noms de jugadors menors.",
+  "instagram": "https://www.instagram.com/voleibolmundet/",
+  "equipos": [
+   {
+    "id": "SFB",
+    "nombre": "Sènior femení B",
+    "liga": "2a Divisió",
+    "tipo": "Federat"
+   },
+   {
+    "id": "SMB",
+    "nombre": "Sènior masculí B",
+    "liga": "Lliga catalana",
+    "tipo": "Federat"
+   },
+   {
+    "id": "JM",
+    "nombre": "Júnior masculí",
+    "liga": "Lliga catalana",
+    "tipo": "Federat"
+   },
+   {
+    "id": "JF",
+    "nombre": "Júnior femení",
+    "liga": "2a Divisió",
+    "tipo": "Federat"
+   },
+   {
+    "id": "JVM",
+    "nombre": "Juvenil masculí",
+    "liga": "2a Divisió",
+    "tipo": "Federat"
+   },
+   {
+    "id": "JVF",
+    "nombre": "Juvenil femení",
+    "liga": "4a Divisió",
+    "tipo": "Federat"
+   },
+   {
+    "id": "CDM",
+    "nombre": "Cadet masculí",
+    "liga": "2a Divisió",
+    "tipo": "Federat"
+   },
+   {
+    "id": "CDF",
+    "nombre": "Cadet femení",
+    "liga": "4a Divisió",
+    "tipo": "Federat"
+   },
+   {
+    "id": "JVFE",
+    "nombre": "Juvenil femení",
+    "liga": "Escolar",
+    "tipo": "Escolar"
+   },
+   {
+    "id": "JVME",
+    "nombre": "Juvenil mixt",
+    "liga": "Escolar",
+    "tipo": "Escolar"
+   },
+   {
+    "id": "CJE",
+    "nombre": "Cadet-juvenil",
+    "liga": "Escolar",
+    "tipo": "Escolar"
+   },
+   {
+    "id": "CDFE",
+    "nombre": "Cadet femení",
+    "liga": "Escolar",
+    "tipo": "Escolar"
+   },
+   {
+    "id": "INF",
+    "nombre": "Infantil mixt",
+    "liga": "Escolar",
+    "tipo": "Escolar"
+   },
+   {
+    "id": "PRE",
+    "nombre": "Preinfantil",
+    "liga": "Escolar",
+    "tipo": "Escolar"
+   },
+   {
+    "id": "ALE",
+    "nombre": "Aleví mixt",
+    "liga": "Escolar",
+    "tipo": "Escolar"
+   }
+  ],
+  "jornadas": [
+   {
+    "finde": "12–13 des",
+    "fecha": "2026-12-12",
+    "post": "DhEZrlEgps7",
+    "partidos": [
+     {
+      "eq": "SFB",
+      "rival": "CV Cerdanyola Verd",
+      "local": false,
+      "res": [
+       3,
+       2
+      ],
+      "nota": "Remuntada i victòria a fora contra un rival molt fort, lluitant fins a l’últim punt.",
+      "img": "img/ig/can-j11-sfb.jpg"
+     },
+     {
+      "eq": "SMB",
+      "rival": "AEE Jaume Balmes",
+      "local": true,
+      "res": [
+       0,
+       3
+      ],
+      "nota": "El resultat no va acompanyar, però el nivell de joc millora setmana rere setmana.",
+      "img": "img/ig/can-j11-smb.jpg"
+     },
+     {
+      "eq": "JM",
+      "rival": "Caracas Júnior",
+      "local": true,
+      "res": [
+       3,
+       1
+      ],
+      "nota": "Tres punts a casa per continuar creixent en aquesta primera fase.",
+      "img": "img/ig/can-j11-jm.jpg"
+     },
+     {
+      "eq": "JF",
+      "rival": "AE Infant Jesús",
+      "local": false,
+      "res": [
+       3,
+       1
+      ],
+      "nota": "Victòria que trenca la mala ratxa.",
+      "img": "img/ig/can-j11-jf.jpg"
+     },
+     {
+      "eq": "JVF",
+      "rival": "CV Sant Andreu",
+      "local": false,
+      "res": [
+       3,
+       2
+      ],
+      "img": "img/ig/can-j11-jvf.jpg"
+     },
+     {
+      "eq": "CDF",
+      "rival": "CV Sant Andreu",
+      "local": false,
+      "res": [
+       3,
+       1
+      ],
+      "img": "img/ig/can-j11-cdf.jpg"
+     },
+     {
+      "eq": "CDFE",
+      "rival": "AEE La Sedeta A",
+      "local": true,
+      "res": [
+       3,
+       1
+      ],
+      "img": "img/ig/can-j11-cdfe.jpg"
+     },
+     {
+      "eq": "INF",
+      "rival": "CE Joan Roca",
+      "local": true,
+      "res": [
+       0,
+       3
+      ],
+      "img": "img/ig/can-j11-inf.jpg"
+     },
+     {
+      "eq": "PRE",
+      "rival": "CE Jesús Maria A",
+      "local": true,
+      "res": [
+       2,
+       3
+      ],
+      "img": "img/ig/can-j11-pre.jpg"
+     }
+    ]
+   },
+   {
+    "finde": "28–29 nov",
+    "fecha": "2026-11-28",
+    "post": "Dgf0oRmAua1",
+    "partidos": [
+     {
+      "eq": "SFB",
+      "rival": "CV Encamp",
+      "local": true,
+      "res": [
+       1,
+       3
+      ],
+      "nota": "Gran segon set contra un rival molt ordenat en defensa; el marcador no reflecteix el bon joc.",
+      "img": "img/ig/can/Dgf0oRmAua1-sfb.jpg"
+     },
+     {
+      "eq": "SMB",
+      "rival": "CE Infant Jesús A",
+      "local": false,
+      "res": [
+       0,
+       3
+      ],
+      "nota": "Sets molt ajustats: l’equip va competir fins a l’últim punt.",
+      "img": "img/ig/can/Dgf0oRmAua1-smb.jpg"
+     },
+     {
+      "eq": "JM",
+      "rival": "CE Hortons",
+      "local": false,
+      "res": [
+       3,
+       0
+      ],
+      "nota": "Tres punts a fora que mantenen l’equip líder.",
+      "img": "img/ig/can/Dgf0oRmAua1-jm.jpg"
+     },
+     {
+      "eq": "JF",
+      "rival": "CV Sant Andreu",
+      "local": true,
+      "res": [
+       2,
+       3
+      ],
+      "img": "img/ig/can/Dgf0oRmAua1-jf.jpg"
+     },
+     {
+      "eq": "JVM",
+      "rival": "CV Andorra",
+      "local": false,
+      "res": [
+       2,
+       3
+      ],
+      "img": "img/ig/can/Dgf0oRmAua1-jvm.jpg"
+     },
+     {
+      "eq": "JVF",
+      "rival": "AEE Jaume Balmes",
+      "local": true,
+      "res": [
+       0,
+       3
+      ],
+      "img": "img/ig/can/Dgf0oRmAua1-jvf.jpg"
+     },
+     {
+      "eq": "CDM",
+      "rival": "CV Andorra",
+      "local": false,
+      "res": [
+       3,
+       0
+      ],
+      "img": "img/ig/can/Dgf0oRmAua1-cdm.jpg"
+     },
+     {
+      "eq": "CDF",
+      "rival": "AEE Jaume Balmes",
+      "local": true,
+      "res": [
+       0,
+       3
+      ],
+      "img": "img/ig/can/Dgf0oRmAua1-cdf.jpg"
+     },
+     {
+      "eq": "JVFE",
+      "rival": "CV Badalona",
+      "local": false,
+      "res": [
+       3,
+       0
+      ],
+      "img": "img/ig/can/Dgf0oRmAua1-jvfe.jpg"
+     },
+     {
+      "eq": "CDFE",
+      "rival": "Escola Pia",
+      "local": false,
+      "res": [
+       3,
+       0
+      ],
+      "img": "img/ig/can/Dgf0oRmAua1-cdfe.jpg"
+     },
+     {
+      "eq": "INF",
+      "rival": "CV Murs Montjuïc",
+      "local": true,
+      "res": [
+       0,
+       3
+      ],
+      "img": "img/ig/can/Dgf0oRmAua1-inf.jpg"
+     },
+     {
+      "eq": "PRE",
+      "rival": "Escola Proa",
+      "local": false,
+      "res": [
+       0,
+       3
+      ],
+      "img": "img/ig/can/Dgf0oRmAua1-pre.jpg"
+     },
+     {
+      "eq": "ALE",
+      "rival": "CEV L'Hospitalet",
+      "local": false,
+      "res": [
+       1,
+       2
+      ],
+      "nota": "Derrota per la mínima després d’un partit molt ben jugat: la victòria és a prop.",
+      "img": "img/ig/can/Dgf0oRmAua1-ale.jpg"
+     }
+    ]
+   },
+   {
+    "finde": "21–22 nov",
+    "fecha": "2026-11-21",
+    "post": "DgLpltJArRk",
+    "partidos": [
+     {
+      "eq": "SFB",
+      "rival": "Cecell Lleida",
+      "local": true,
+      "res": [
+       1,
+       3
+      ],
+      "nota": "Bon atac i molts intercanvis llargs contra un rival molt encertat en defensa.",
+      "img": "img/ig/can/DgLpltJArRk-sfb.jpg"
+     },
+     {
+      "eq": "SMB",
+      "rival": "Sènior Blanc VSF",
+      "local": false,
+      "res": [
+       3,
+       0
+      ],
+      "nota": "Tercera victòria de l’equip.",
+      "img": "img/ig/can/DgLpltJArRk-smb.jpg"
+     },
+     {
+      "eq": "JM",
+      "rival": "CV Murs Montjuïc",
+      "local": false,
+      "res": [
+       2,
+       3
+      ],
+      "nota": "S’escapa el tie-break per detalls contra un rival molt contundent.",
+      "img": "img/ig/can/DgLpltJArRk-jm.jpg"
+     },
+     {
+      "eq": "JF",
+      "rival": "Virolai",
+      "local": true,
+      "res": [
+       2,
+       3
+      ],
+      "nota": "Gran inici de partit; el tie-break es va decidir per molt poc.",
+      "img": "img/ig/can/DgLpltJArRk-jf.jpg"
+     },
+     {
+      "eq": "JVM",
+      "rival": "AEE Jaume Balmes",
+      "local": false,
+      "res": [
+       3,
+       2
+      ],
+      "img": "img/ig/can/DgLpltJArRk-jvm.jpg"
+     },
+     {
+      "eq": "JVF",
+      "rival": "Virolai",
+      "local": true,
+      "res": [
+       3,
+       1
+      ],
+      "img": "img/ig/can/DgLpltJArRk-jvf.jpg"
+     },
+     {
+      "eq": "CDM",
+      "rival": "AEE Jaume Balmes",
+      "local": false,
+      "res": [
+       3,
+       0
+      ],
+      "img": "img/ig/can/DgLpltJArRk-cdm.jpg"
+     },
+     {
+      "eq": "CDF",
+      "rival": "Virolai",
+      "local": true,
+      "res": [
+       1,
+       3
+      ],
+      "img": "img/ig/can/DgLpltJArRk-cdf.jpg"
+     },
+     {
+      "eq": "JVME",
+      "rival": "La Sedeta",
+      "local": false,
+      "res": [
+       3,
+       1
+      ],
+      "img": "img/ig/can/DgLpltJArRk-jvme.jpg"
+     },
+     {
+      "eq": "JVFE",
+      "rival": "Escola Pineda",
+      "local": false,
+      "res": [
+       1,
+       3
+      ],
+      "img": "img/ig/can/DgLpltJArRk-jvfe.jpg"
+     },
+     {
+      "eq": "CDFE",
+      "rival": "Lycée Français Gavà",
+      "local": true,
+      "res": [
+       3,
+       1
+      ],
+      "img": "img/ig/can/DgLpltJArRk-cdfe.jpg"
+     },
+     {
+      "eq": "ALE",
+      "rival": "Fundació Teresianes",
+      "local": true,
+      "res": [
+       1,
+       2
+      ],
+      "nota": "Un altre 1–2 ajustat i uns ànims que es van sentir com mai.",
+      "img": "img/ig/can/DgLpltJArRk-ale.jpg"
+     }
+    ]
+   },
+   {
+    "finde": "14–15 nov",
+    "fecha": "2026-11-14",
+    "post": "Df8SQY-gsAg",
+    "partidos": [
+     {
+      "eq": "SFB",
+      "rival": "AEE Ins Montserrat",
+      "local": false,
+      "res": [
+       1,
+       3
+      ],
+      "nota": "Reacció per guanyar el tercer set; molt per aprendre per tornar més forts.",
+      "img": "img/ig/can/Df8SQY-gsAg-sfb.jpg"
+     },
+     {
+      "eq": "SMB",
+      "rival": "AE Sandor B",
+      "local": true,
+      "res": [
+       0,
+       3
+      ],
+      "nota": "Primer set molt igualat contra un rival amb molta actitud.",
+      "img": "img/ig/can/Df8SQY-gsAg-smb.jpg"
+     },
+     {
+      "eq": "JM",
+      "rival": "Magic Viladecans",
+      "local": true,
+      "res": [
+       3,
+       0
+      ],
+      "img": "img/ig/can/Df8SQY-gsAg-jm.jpg"
+     },
+     {
+      "eq": "JF",
+      "rival": "AEE Ins Montserrat",
+      "local": false,
+      "res": [
+       2,
+       3
+      ],
+      "img": "img/ig/can/Df8SQY-gsAg-jf.jpg"
+     },
+     {
+      "eq": "JVM",
+      "rival": "CV Sant Andreu",
+      "local": true,
+      "res": [
+       3,
+       0
+      ],
+      "img": "img/ig/can/Df8SQY-gsAg-jvm.jpg"
+     },
+     {
+      "eq": "JVF",
+      "rival": "Juventut Les Corts",
+      "local": false,
+      "res": [
+       3,
+       1
+      ],
+      "img": "img/ig/can/Df8SQY-gsAg-jvf.jpg"
+     },
+     {
+      "eq": "CDM",
+      "rival": "CV Sant Andreu",
+      "local": true,
+      "res": [
+       3,
+       2
+      ],
+      "img": "img/ig/can/Df8SQY-gsAg-cdm.jpg"
+     },
+     {
+      "eq": "CDF",
+      "rival": "Juventut Les Corts",
+      "local": false,
+      "res": [
+       3,
+       0
+      ],
+      "img": "img/ig/can/Df8SQY-gsAg-cdf.jpg"
+     },
+     {
+      "eq": "JVFE",
+      "rival": "Escola Virolai",
+      "local": true,
+      "res": [
+       3,
+       1
+      ],
+      "img": "img/ig/can/Df8SQY-gsAg-jvfe.jpg"
+     },
+     {
+      "eq": "JVME",
+      "rival": "Volei Ciutat Vella",
+      "local": false,
+      "res": [
+       1,
+       3
+      ],
+      "img": "img/ig/can/Df8SQY-gsAg-jvme.jpg"
+     },
+     {
+      "eq": "CDFE",
+      "rival": "Vòlei Els Arcs",
+      "local": false,
+      "res": [
+       0,
+       3
+      ],
+      "img": "img/ig/can/Df8SQY-gsAg-cdfe.jpg"
+     },
+     {
+      "eq": "INF",
+      "rival": "Escola Orlandai A",
+      "local": false,
+      "res": [
+       1,
+       3
+      ],
+      "img": "img/ig/can/Df8SQY-gsAg-inf.jpg"
+     },
+     {
+      "eq": "ALE",
+      "rival": "CV Murs Montjuïc",
+      "local": false,
+      "res": [
+       1,
+       2
+      ],
+      "nota": "Un altre set guanyat i un equip cada cop més tranquil amb la pilota.",
+      "img": "img/ig/can/Df8SQY-gsAg-ale.jpg"
+     }
+    ]
+   },
+   {
+    "finde": "7–8 nov",
+    "fecha": "2026-11-07",
+    "post": "DfmmvHJDmv8",
+    "partidos": [
+     {
+      "eq": "SFB",
+      "rival": "SD Espanyol",
+      "local": false,
+      "res": [
+       3,
+       0
+      ],
+      "nota": "Victòria còmoda i treballada per continuar entre les quatre primeres.",
+      "img": "img/ig/can/DfmmvHJDmv8-sfb.jpg"
+     },
+     {
+      "eq": "SMB",
+      "rival": "Multiverse M",
+      "local": false,
+      "res": [
+       1,
+       3
+      ],
+      "nota": "Partit molt disputat contra un rival potent i amb experiència.",
+      "img": "img/ig/can/DfmmvHJDmv8-smb.jpg"
+     },
+     {
+      "eq": "JM",
+      "rival": "AEE Ins Montserrat",
+      "local": true,
+      "res": [
+       3,
+       0
+      ],
+      "img": "img/ig/can/DfmmvHJDmv8-jm.jpg"
+     },
+     {
+      "eq": "JF",
+      "rival": "CV SM Paltroneto",
+      "local": false,
+      "res": [
+       1,
+       3
+      ],
+      "img": "img/ig/can/DfmmvHJDmv8-jf.jpg"
+     },
+     {
+      "eq": "JVM",
+      "rival": "CV Murs Montjuïc",
+      "local": true,
+      "res": [
+       0,
+       3
+      ],
+      "img": "img/ig/can/DfmmvHJDmv8-jvm.jpg"
+     },
+     {
+      "eq": "JVF",
+      "rival": "Vòlei Proa",
+      "local": false,
+      "res": [
+       3,
+       0
+      ],
+      "img": "img/ig/can/DfmmvHJDmv8-jvf.jpg"
+     },
+     {
+      "eq": "CDM",
+      "rival": "CV Murs Montjuïc",
+      "local": true,
+      "res": [
+       2,
+       3
+      ],
+      "img": "img/ig/can/DfmmvHJDmv8-cdm.jpg"
+     },
+     {
+      "eq": "CDF",
+      "rival": "Vòlei Proa",
+      "local": false,
+      "res": [
+       3,
+       1
+      ],
+      "img": "img/ig/can/DfmmvHJDmv8-cdf.jpg"
+     },
+     {
+      "eq": "JVFE",
+      "rival": "Escola Sadako A",
+      "local": false,
+      "res": [
+       1,
+       3
+      ],
+      "img": "img/ig/can/DfmmvHJDmv8-jvfe.jpg"
+     },
+     {
+      "eq": "CJE",
+      "rival": "Immaco Anna Ravell",
+      "local": true,
+      "res": [
+       1,
+       3
+      ],
+      "img": "img/ig/can/DfmmvHJDmv8-cje.jpg"
+     },
+     {
+      "eq": "INF",
+      "rival": "Lycée Français",
+      "local": true,
+      "res": [
+       1,
+       3
+      ],
+      "img": "img/ig/can/DfmmvHJDmv8-inf.jpg"
+     },
+     {
+      "eq": "PRE",
+      "rival": "CV Sant Just Blanc",
+      "local": false,
+      "res": [
+       0,
+       3
+      ],
+      "img": "img/ig/can/DfmmvHJDmv8-pre.jpg"
+     },
+     {
+      "eq": "ALE",
+      "rival": "Club Juventut Les Corts",
+      "local": false,
+      "res": [
+       1,
+       2
+      ],
+      "nota": "Un set guanyat i cada cop més pilotes que passen la xarxa.",
+      "img": "img/ig/can/DfmmvHJDmv8-ale.jpg"
+     }
+    ]
+   },
+   {
+    "finde": "31 oct–1 nov",
+    "fecha": "2026-10-31",
+    "post": "DfWeyWxAjbP",
+    "partidos": [
+     {
+      "eq": "JM",
+      "rival": "CV Sant Just",
+      "local": false,
+      "res": [
+       3,
+       1
+      ],
+      "nota": "Tres punts importants fora de casa: l’equip marca el seu estil de joc.",
+      "img": "img/ig/can/DfWeyWxAjbP-jm.jpg"
+     }
+    ]
+   },
+   {
+    "finde": "24–25 oct",
+    "fecha": "2026-10-24",
+    "post": "DfDpn4IgowQ",
+    "partidos": [
+     {
+      "eq": "SFB",
+      "rival": "CV Les Franqueses",
+      "local": null,
+      "res": [
+       3,
+       2
+      ],
+      "nota": "Victòria al tie-break després d’un partit d’anades i tornades.",
+      "img": "img/ig/can/DfDpn4IgowQ-sfb.jpg"
+     },
+     {
+      "eq": "SMB",
+      "rival": "CV Sant Just",
+      "local": true,
+      "res": [
+       3,
+       1
+      ],
+      "nota": "Segona victòria seguida, remuntant després de perdre el primer set.",
+      "img": "img/ig/can/DfDpn4IgowQ-smb.jpg"
+     },
+     {
+      "eq": "JF",
+      "rival": "SD Espanyol",
+      "local": true,
+      "res": [
+       3,
+       0
+      ],
+      "img": "img/ig/can/DfDpn4IgowQ-jf.jpg"
+     },
+     {
+      "eq": "JVM",
+      "rival": "CV SM Paltroneto",
+      "local": false,
+      "res": [
+       0,
+       3
+      ],
+      "img": "img/ig/can/DfDpn4IgowQ-jvm.jpg"
+     },
+     {
+      "eq": "JVF",
+      "rival": "La Salle Bonanova",
+      "local": true,
+      "res": [
+       3,
+       1
+      ],
+      "img": "img/ig/can/DfDpn4IgowQ-jvf.jpg"
+     },
+     {
+      "eq": "CDM",
+      "rival": "CV SM Paltroneto",
+      "local": false,
+      "res": [
+       3,
+       2
+      ],
+      "img": "img/ig/can/DfDpn4IgowQ-cdm.jpg"
+     },
+     {
+      "eq": "CDF",
+      "rival": "La Salle Bonanova",
+      "local": true,
+      "res": [
+       0,
+       3
+      ],
+      "img": "img/ig/can/DfDpn4IgowQ-cdf.jpg"
+     },
+     {
+      "eq": "JVME",
+      "rival": "AEE La Sedeta A",
+      "local": false,
+      "res": [
+       2,
+       3
+      ],
+      "img": "img/ig/can/DfDpn4IgowQ-jvme.jpg"
+     },
+     {
+      "eq": "JVFE",
+      "rival": "AEE Ins Montserrat",
+      "local": false,
+      "res": [
+       3,
+       2
+      ],
+      "img": "img/ig/can/DfDpn4IgowQ-jvfe.jpg"
+     },
+     {
+      "eq": "PRE",
+      "rival": "Lycée Français B",
+      "local": true,
+      "res": [
+       3,
+       1
+      ],
+      "img": "img/ig/can/DfDpn4IgowQ-pre.jpg"
+     },
+     {
+      "eq": "ALE",
+      "rival": "AEE Jaume Balmes B",
+      "local": true,
+      "res": [
+       1,
+       2
+      ],
+      "img": "img/ig/can/DfDpn4IgowQ-ale.jpg"
+     }
+    ]
+   },
+   {
+    "finde": "17–18 oct",
+    "fecha": "2026-10-17",
+    "post": "DexRMVOggsw",
+    "partidos": [
+     {
+      "eq": "SFB",
+      "rival": "Alpicat Volei",
+      "local": null,
+      "res": [
+       1,
+       3
+      ],
+      "nota": "Un tercer set molt sòlid; cal polir detalls i guanyar regularitat.",
+      "img": "img/ig/can/DexRMVOggsw-sfb.jpg"
+     },
+     {
+      "eq": "SMB",
+      "rival": "CV Castelldefels B",
+      "local": true,
+      "res": [
+       3,
+       0
+      ],
+      "nota": "Partit molt complet, imposant el ritme des de l’inici.",
+      "img": "img/ig/can/DexRMVOggsw-smb.jpg"
+     },
+     {
+      "eq": "JM",
+      "rival": "AE Sandor A",
+      "local": true,
+      "res": [
+       3,
+       0
+      ],
+      "img": "img/ig/can/DexRMVOggsw-jm.jpg"
+     },
+     {
+      "eq": "JF",
+      "rival": "Sagrat Cor Diputació",
+      "local": false,
+      "res": [
+       3,
+       0
+      ],
+      "img": "img/ig/can/DexRMVOggsw-jf.jpg"
+     },
+     {
+      "eq": "JVM",
+      "rival": "Balàfia Vòlei",
+      "local": true,
+      "res": [
+       3,
+       0
+      ],
+      "img": "img/ig/can/DexRMVOggsw-jvm.jpg"
+     },
+     {
+      "eq": "JVF",
+      "rival": "Montserrat / St. Gervasi",
+      "local": false,
+      "res": [
+       3,
+       1
+      ],
+      "img": "img/ig/can/DexRMVOggsw-jvf.jpg"
+     },
+     {
+      "eq": "CDM",
+      "rival": "Balàfia Vòlei",
+      "local": true,
+      "res": [
+       3,
+       1
+      ],
+      "img": "img/ig/can/DexRMVOggsw-cdm.jpg"
+     },
+     {
+      "eq": "CDF",
+      "rival": "Montserrat / St. Gervasi",
+      "local": false,
+      "res": [
+       3,
+       1
+      ],
+      "img": "img/ig/can/DexRMVOggsw-cdf.jpg"
+     },
+     {
+      "eq": "JVFE",
+      "rival": "Escolapis Sarrià A",
+      "local": true,
+      "res": [
+       2,
+       3
+      ],
+      "img": "img/ig/can/DexRMVOggsw-jvfe.jpg"
+     },
+     {
+      "eq": "CDFE",
+      "rival": "CELH A. Rumbau",
+      "local": false,
+      "res": [
+       0,
+       3
+      ],
+      "img": "img/ig/can/DexRMVOggsw-cdfe.jpg"
+     },
+     {
+      "eq": "PRE",
+      "rival": "RMSI Sports",
+      "local": false,
+      "res": [
+       0,
+       3
+      ],
+      "img": "img/ig/can/DexRMVOggsw-pre.jpg"
+     },
+     {
+      "eq": "ALE",
+      "rival": "CV Sant Just",
+      "local": false,
+      "res": [
+       1,
+       2
+      ],
+      "nota": "Per a molts, el primer partit de la seva vida. I amb un set guanyat!",
+      "img": "img/ig/can/DexRMVOggsw-ale.jpg"
+     }
+    ]
+   },
+   {
+    "finde": "10–11 oct",
+    "fecha": "2026-10-10",
+    "post": "DefXy5iAtPU",
+    "partidos": [
+     {
+      "eq": "SFB",
+      "rival": "CV Cerdanyola Verd",
+      "local": null,
+      "res": [
+       1,
+       3
+      ],
+      "img": "img/ig/can/DefXy5iAtPU-sfb.jpg"
+     },
+     {
+      "eq": "SMB",
+      "rival": "CE Infant Jesús A",
+      "local": true,
+      "res": [
+       1,
+       3
+      ],
+      "img": "img/ig/can/DefXy5iAtPU-smb.jpg"
+     },
+     {
+      "eq": "JM",
+      "rival": "Caracas Júnior",
+      "local": false,
+      "res": [
+       3,
+       2
+      ],
+      "nota": "Segona victòria, girant el partit.",
+      "img": "img/ig/can/DefXy5iAtPU-jm.jpg"
+     }
+    ]
+   },
+   {
+    "finde": "3–4 oct",
+    "fecha": "2026-10-03",
+    "post": "DeMgTX8gp6w",
+    "partidos": [
+     {
+      "eq": "SMB",
+      "rival": "AEE Jaume Balmes",
+      "local": null,
+      "res": [
+       1,
+       3
+      ],
+      "nota": "Debut amb un set guanyat i molt esperit de lluita.",
+      "img": "img/ig/can/DeMgTX8gp6w-smb.jpg"
+     },
+     {
+      "eq": "JF",
+      "rival": "Infant Jesús",
+      "local": true,
+      "res": [
+       2,
+       3
+      ],
+      "nota": "Remuntada fins al tie-break en un partit molt disputat.",
+      "img": "img/ig/can/DeMgTX8gp6w-jf.jpg"
+     },
+     {
+      "eq": "JVF",
+      "rival": "CV Sant Andreu Blau",
+      "local": true,
+      "res": [
+       3,
+       0
+      ],
+      "img": "img/ig/can/DeMgTX8gp6w-jvf.jpg"
+     },
+     {
+      "eq": "CDF",
+      "rival": "CV Sant Andreu Blau",
+      "local": true,
+      "res": [
+       3,
+       1
+      ],
+      "img": "img/ig/can/DeMgTX8gp6w-cdf.jpg"
+     }
+    ]
+   }
+  ]
+ },
+ "galeria": {
+  "titulo": "Sènior masculí",
+  "fotos": [
+   [
+    "img/partido/p1.jpg",
+    "J11 · Servei en salt contra el Tren de Sóller"
+   ],
+   [
+    "img/partido/p6.jpg",
+    "J11 · Celebració després del punt"
+   ],
+   [
+    "img/partido/p4.jpg",
+    "J11 · Atac per la zona 4"
+   ],
+   [
+    "img/partido/p7.jpg",
+    "J11 · Pinya de l’equip"
+   ],
+   [
+    "img/partido/p3.jpg",
+    "J7 · Rematada del dorsal 24 contra el CN Sabadell"
+   ],
+   [
+    "img/partido/p5.jpg",
+    "J7 · Rematada a la xarxa"
+   ],
+   [
+    "img/partido/p2.jpg",
+    "J7 · Servei potent"
+   ],
+   [
+    "img/partido/p8.jpg",
+    "J7 · Atac des de la zona de darrere"
+   ]
+  ]
+ },
+ "instagram": {
+  "cuenta": "voleibolmundet",
+  "url": "https://www.instagram.com/voleibolmundet/",
+  "nota": "Cartells de resultat publicats pel club a Instagram, de la J1 a la J11 del masculí i els partits del femení A d’aquelles setmanes. Tots són a Resultats.",
+  "jornadas": [
+   {
+    "finde": "2026-12-12",
+    "titulo": "Cap de setmana del 12–13 des",
+    "post": "https://www.instagram.com/voleibolmundet/p/DhEZrlEgps7/",
+    "partidos": [
+     {
+      "id": "sm-j11",
+      "equipo": "SM",
+      "j": 11,
+      "img": "img/ig/sm-j11.jpg",
+      "res": [
+       3,
+       0
+      ],
+      "local": true,
+      "rival": "CVS Tren de Sóller",
+      "resumen": "Victòria 3–0 contra un rival que va anar a menys a cada set. El bloc i la defensa als inicis de set van obrir distància, i l’equip tanca la primera volta segon."
+     },
+     {
+      "id": "sf-monjos",
+      "equipo": "SFA",
+      "img": "img/ig/sf-monjos.jpg",
+      "res": [
+       1,
+       3
+      ],
+      "local": true,
+      "rival": "CV Monjos",
+      "resumen": "Derrota 1–3 a casa en un partit irregular, sobretot en el K1 (recepció i primer atac). Toca continuar treballant."
+     }
+    ]
+   },
+   {
+    "finde": "2026-12-06",
+    "titulo": "Cap de setmana del 5–6 des",
+    "post": "https://www.instagram.com/voleibolmundet/p/Dg0VlgTCyzk/",
+    "partidos": [
+     {
+      "id": "sm-j10",
+      "equipo": "SM",
+      "j": 10,
+      "img": "img/ig/sm-j10.jpg",
+      "res": [
+       3,
+       0
+      ],
+      "local": false,
+      "rival": "CV Manacor",
+      "resumen": "Victòria clara a fora a Manacor: partit seriós i complet, amb bona defensa, atac decidit i sense deixar que el rival agafés ritme."
+     }
+    ]
+   },
+   {
+    "finde": "2026-11-28",
+    "titulo": "Cap de setmana del 28–29 nov",
+    "post": "https://www.instagram.com/voleibolmundet/p/Dgf0oRmAua1/",
+    "partidos": [
+     {
+      "id": "sm-j9",
+      "equipo": "SM",
+      "j": 9,
+      "img": "img/ig/sm-j9.jpg",
+      "res": [
+       0,
+       3
+      ],
+      "local": true,
+      "rival": "Kizuna Vòlei Manresa",
+      "resumen": "Segona derrota seguida. Un inici fluix en recepció al primer set va marcar el partit. Les lesions pesen, però el que s’ha sumat a la primera volta dona marge a la classificació."
+     },
+     {
+      "id": "sf-lleida",
+      "equipo": "SFA",
+      "img": "img/ig/sf-lleida.jpg",
+      "res": [
+       0,
+       3
+      ],
+      "local": true,
+      "rival": "Cecell Lleida",
+      "sets": [
+       "23-25",
+       "24-26",
+       "26-28"
+      ],
+      "resumen": "Derrota contra les líders invictes en un partit molt igualat: els tres sets es van decidir per dos punts."
+     }
+    ]
+   },
+   {
+    "finde": "2026-11-22",
+    "titulo": "Cap de setmana del 21–22 nov",
+    "post": "https://www.instagram.com/voleibolmundet/p/DgLpltJArRk/",
+    "partidos": [
+     {
+      "id": "sm-j8",
+      "equipo": "SM",
+      "j": 8,
+      "img": "img/ig/sm-j8.jpg",
+      "res": [
+       2,
+       3
+      ],
+      "local": false,
+      "rival": "Club Vòlei Arcs",
+      "resumen": "Derrota al tie-break en un mal partit, marcat per les baixes, les lesions i poca intensitat des de l’inici."
+     },
+     {
+      "id": "sf-arcs",
+      "equipo": "SFA",
+      "img": "img/ig/sf-arcs.jpg",
+      "res": [
+       3,
+       1
+      ],
+      "local": true,
+      "rival": "Volei Els Arcs",
+      "resumen": "Victòria 3–1: domini als dos primers sets, les visitants van apretar al tercer i es va tancar al quart. Cinquena victòria seguida."
+     }
+    ]
+   },
+   {
+    "finde": "2026-11-14",
+    "titulo": "Cap de setmana del 14–15 nov",
+    "post": "https://www.instagram.com/voleibolmundet/p/Df8SQY-gsAg/",
+    "partidos": [
+     {
+      "id": "sm-j7",
+      "equipo": "SM",
+      "j": 7,
+      "img": "img/ig/sm-j7.jpg",
+      "res": [
+       3,
+       1
+      ],
+      "local": true,
+      "rival": "Club Natació Sabadell",
+      "resumen": "Tres punts contra el cuer que posen l’equip a la part alta, tot i que sense el nivell de les últimes jornades: es van escapar avantatges de fins a 8 punts que van deixar entrar el rival al partit."
+     },
+     {
+      "id": "sf-vilassar",
+      "equipo": "SFA",
+      "img": "img/ig/sf-vilassar.jpg",
+      "res": [
+       3,
+       0
+      ],
+      "local": true,
+      "rival": "Vòlei Vilassar",
+      "resumen": "Victòria 3–0 en un partit molt controlat. Quarta victòria seguida i l’equip entra en llocs de promoció."
+     }
+    ]
+   },
+   {
+    "finde": "2026-11-07",
+    "titulo": "Cap de setmana del 7–8 nov",
+    "post": "https://www.instagram.com/voleibolmundet/p/DfmmvHJDmv8/",
+    "partidos": [
+     {
+      "id": "sm-j6",
+      "equipo": "SM",
+      "j": 6,
+      "img": "img/ig/sm-j6.jpg",
+      "res": [
+       3,
+       1
+      ],
+      "local": false,
+      "rival": "CV Sant Martí Paltroneto",
+      "resumen": "Victòria a fora al derbi de la ciutat, amb el partit controlat de principi a fi, tot i que algunes desconnexions van complicar finals de set que estaven encarrilats."
+     },
+     {
+      "id": "sf-barbera",
+      "equipo": "SFA",
+      "img": "img/ig/sf-barbera.jpg",
+      "res": [
+       3,
+       1
+      ],
+      "local": true,
+      "rival": "CV Barberà",
+      "resumen": "Victòria 3–1. Continua la bona ratxa i es nota la millora com a equip."
+     }
+    ]
+   },
+   {
+    "finde": "2026-11-01",
+    "titulo": "Cap de setmana del 31 oct–1 nov",
+    "post": "https://www.instagram.com/voleibolmundet/p/DfWeyWxAjbP/",
+    "partidos": [
+     {
+      "id": "sm-j5",
+      "equipo": "SM",
+      "j": 5,
+      "img": "img/ig/sm-j5.jpg",
+      "res": [
+       3,
+       1
+      ],
+      "local": true,
+      "rival": "Vikings Volei Prat",
+      "resumen": "Victòria contra un dels líders. Els dos primers sets van caure per la mínima, el tercer va ser per al rival i el bloc va tancar el quart amb un 25–11."
+     },
+     {
+      "id": "sf-esplugues",
+      "equipo": "SFA",
+      "img": "img/ig/sf-esplugues.jpg",
+      "res": [
+       3,
+       2
+      ],
+      "local": false,
+      "rival": "CV Esplugues",
+      "resumen": "Remuntada a fora: de 2–0 en contra a 3–2. La dinàmica que cal per entrar al grup de promoció."
+     }
+    ]
+   },
+   {
+    "finde": "2026-10-24",
+    "titulo": "Cap de setmana del 24–25 oct",
+    "post": "https://www.instagram.com/voleibolmundet/p/DfDpn4IgowQ/",
+    "partidos": [
+     {
+      "id": "sm-j4",
+      "equipo": "SM",
+      "j": 4,
+      "img": "img/ig/sm-j4.jpg",
+      "res": [
+       3,
+       1
+      ],
+      "local": false,
+      "rival": "Club Vòlei Olot",
+      "resumen": "Tres punts en un desplaçament difícil. Després de cedir el primer set per la mínima, el servei i el bloc-defensa van donar el control del partit."
+     },
+     {
+      "id": "sf-santesteve",
+      "equipo": "SFA",
+      "img": "img/ig/sf-santesteve.jpg",
+      "res": [
+       3,
+       0
+      ],
+      "local": true,
+      "rival": "Fakoy Sant Esteve",
+      "resumen": "Primera victòria de la temporada, 3–0, i primers punts a la classificació."
+     }
+    ]
+   },
+   {
+    "finde": "2026-10-17",
+    "titulo": "Cap de setmana del 17–18 oct",
+    "post": "https://www.instagram.com/voleibolmundet/p/DexRMVOggsw/",
+    "partidos": [
+     {
+      "id": "sm-j3",
+      "equipo": "SM",
+      "j": 3,
+      "img": "img/ig/sm-j3.jpg",
+      "res": [
+       3,
+       1
+      ],
+      "local": true,
+      "rival": "CV Barberà",
+      "resumen": "Remuntada després d’un primer set en què el servei rival va fer molt de mal. Des del segon, el servei i el bloc van marcar el ritme, amb l’ajuda dels júniors."
+     },
+     {
+      "id": "sf-monjos-ida",
+      "equipo": "SFA",
+      "img": "img/ig/sf-monjos-ida.jpg",
+      "res": [
+       0,
+       3
+      ],
+      "local": false,
+      "rival": "CV Els Monjos",
+      "resumen": "Derrota 3–0 després d’un mal inici. Hi ha molta feina per endavant, però els ànims continuen amunt."
+     }
+    ]
+   },
+   {
+    "finde": "2026-10-11",
+    "titulo": "Cap de setmana del 10–11 oct",
+    "post": "https://www.instagram.com/voleibolmundet/p/DefXy5iAtPU/",
+    "partidos": [
+     {
+      "id": "sm-j2",
+      "equipo": "SM",
+      "j": 2,
+      "img": "img/ig/sm-j2.jpg",
+      "res": [
+       3,
+       2
+      ],
+      "local": false,
+      "rival": "Hidropres CEVL'H",
+      "resumen": "Primera victòria en el retorn a Primera Nacional, en un partit agònic que es va decidir al cinquè set per petits detalls."
+     },
+     {
+      "id": "sf-lleida-ida",
+      "equipo": "SFA",
+      "img": "img/ig/sf-lleida-ida.jpg",
+      "res": [
+       1,
+       3
+      ],
+      "local": false,
+      "rival": "Cecell Lleida",
+      "resumen": "Derrota contra un rival superior que va imposar el seu ritme; no es van aprofitar els seus moments més baixos."
+     },
+     {
+      "id": "sf-arcs-ida",
+      "equipo": "SFA",
+      "img": "img/ig/sf-arcs-ida.jpg",
+      "res": [
+       0,
+       3
+      ],
+      "local": false,
+      "rival": "Volei Els Arcs",
+      "resumen": "Partit fluix: va faltar controlar l’error i apretar amb el servei, com exigeix la categoria."
+     }
+    ]
+   },
+   {
+    "finde": "2026-10-03",
+    "titulo": "Cap de setmana del 3–4 oct",
+    "post": "https://www.instagram.com/voleibolmundet/p/DeMgTX8gp6w/",
+    "partidos": [
+     {
+      "id": "sm-j1",
+      "equipo": "SM",
+      "j": 1,
+      "img": "img/ig/sm-j1.jpg",
+      "res": [
+       1,
+       3
+      ],
+      "local": true,
+      "rival": "Club Voleibol Eivissa",
+      "resumen": "Debut a Primera Nacional contra un rival amb molta experiència. Mundet va anar per davant a tots els sets, però la defensa rival i els errors propis van donar la victòria a l’Eivissa."
+     }
+    ]
+   }
+  ]
+ },
+ "youtube": {
+  "canal": "https://www.youtube.com/@CVMundet",
+  "handle": "@CVMundet",
+  "suscriptores": 147,
+  "videos": 145,
+  "directo_url": "https://www.youtube.com/@CVMundet/live",
+  "directo": {
+   "activo": false,
+   "titulo": "",
+   "url": ""
+  },
+  "nota": "Retransmetem en directe els partits a casa del sènior masculí i després els tornem a penjar al canal.",
+  "recientes": [
+   {
+    "id": "mUIU8IM8Efk",
+    "tipo": "Vlog",
+    "dur": "3:56",
+    "titulo": "Un dia sent dives a Mallorca"
+   },
+   {
+    "id": "ZpVPlJ4gju0",
+    "tipo": "Directe",
+    "dur": "1:41:09",
+    "titulo": "CV Mundet vs CV Manresa",
+    "j": 9
+   },
+   {
+    "id": "JXSwZpW0F2k",
+    "tipo": "Partit",
+    "dur": "29:46",
+    "titulo": "Olot vs Mundet | J4",
+    "j": 4
+   },
+   {
+    "id": "86_bv2SP55M",
+    "tipo": "Directe",
+    "dur": "2:36:54",
+    "titulo": "CV Mundet vs Vikings el Prat",
+    "j": 5
+   }
+  ]
+ },
+ "plantilla": [
+  {
+   "dorsal": 10,
+   "nombre": "Nicolas Santin",
+   "pos": "Col·locador",
+   "sets": 24,
+   "stats": [
+    [
+     "Assistències",
+     "208"
+    ],
+    [
+     "% assistència",
+     "43%"
+    ],
+    [
+     "Blocs",
+     "9"
+    ]
+   ]
+  },
+  {
+   "dorsal": 8,
+   "nombre": "Caf",
+   "pos": "Col·locador",
+   "sets": 4,
+   "stats": [
+    [
+     "Assistències",
+     "6"
+    ],
+    [
+     "% assistència",
+     "46%"
+    ],
+    [
+     "Asos",
+     "1"
+    ]
+   ]
+  },
+  {
+   "dorsal": 73,
+   "nombre": "Miquel Ortega",
+   "pos": "Col·locador",
+   "sets": 2,
+   "stats": []
+  },
+  {
+   "dorsal": 7,
+   "nombre": "Jan Joustra",
+   "pos": "Receptor",
+   "sets": 24,
+   "stats": [
+    [
+     "Punts",
+     "104"
+    ],
+    [
+     "Eficàcia atac",
+     "24%"
+    ],
+    [
+     "Asos",
+     "9"
+    ]
+   ]
+  },
+  {
+   "dorsal": 4,
+   "nombre": "Richard",
+   "pos": "Receptor",
+   "sets": 18,
+   "stats": [
+    [
+     "Punts",
+     "39"
+    ],
+    [
+     "Eficàcia atac",
+     "27%"
+    ],
+    [
+     "Recepció +",
+     "70%"
+    ]
+   ]
+  },
+  {
+   "dorsal": 9,
+   "nombre": "Dario Sanchez",
+   "pos": "Receptor",
+   "sets": 12,
+   "stats": [
+    [
+     "Punts",
+     "20"
+    ],
+    [
+     "Eficàcia atac",
+     "24%"
+    ],
+    [
+     "Recepció +",
+     "67%"
+    ]
+   ]
+  },
+  {
+   "dorsal": 23,
+   "nombre": "Izan",
+   "pos": "Receptor",
+   "sets": 1,
+   "stats": [
+    [
+     "Punts",
+     "1"
+    ],
+    [
+     "Asos",
+     "1"
+    ]
+   ]
+  },
+  {
+   "dorsal": 24,
+   "nombre": "Sergio Ares",
+   "pos": "Oposat",
+   "sets": 23,
+   "stats": [
+    [
+     "Punts",
+     "56"
+    ],
+    [
+     "Eficàcia atac",
+     "22%"
+    ],
+    [
+     "Defensa +",
+     "70%"
+    ]
+   ]
+  },
+  {
+   "dorsal": 19,
+   "nombre": "Nicolau Joustra",
+   "pos": "Central",
+   "sets": 24,
+   "stats": [
+    [
+     "Punts",
+     "90"
+    ],
+    [
+     "Blocs",
+     "38"
+    ],
+    [
+     "Eficàcia atac",
+     "54%"
+    ]
+   ]
+  },
+  {
+   "dorsal": 12,
+   "nombre": "Leo Oreo",
+   "pos": "Central",
+   "sets": 16,
+   "stats": [
+    [
+     "Punts",
+     "25"
+    ],
+    [
+     "Blocs",
+     "8"
+    ],
+    [
+     "Asos",
+     "4"
+    ]
+   ]
+  },
+  {
+   "dorsal": 11,
+   "nombre": "Vidal Martinez",
+   "pos": "Central",
+   "sets": 13,
+   "stats": [
+    [
+     "Punts",
+     "23"
+    ],
+    [
+     "Blocs",
+     "10"
+    ],
+    [
+     "Eficàcia atac",
+     "27%"
+    ]
+   ]
+  },
+  {
+   "dorsal": 5,
+   "nombre": "Miguel Alcañiz",
+   "pos": "Líbero",
+   "sets": 21,
+   "stats": [
+    [
+     "Recepcions",
+     "118"
+    ],
+    [
+     "Recepció +",
+     "71%"
+    ],
+    [
+     "Defenses",
+     "72"
+    ]
+   ]
+  },
+  {
+   "dorsal": 13,
+   "nombre": "Albert Reverte",
+   "pos": "Líbero",
+   "sets": 5,
+   "stats": [
+    [
+     "Recepcions",
+     "7"
+    ],
+    [
+     "Recepció +",
+     "57%"
+    ],
+    [
+     "Defenses",
+     "8"
+    ]
+   ]
+  }
+ ],
+ "plantilla_nota": "Sets jugats i números acumulats als partits amb full d’estadística (J2, J3, J5, J7, J10 i J11).",
+ "lang": "ca"
+}

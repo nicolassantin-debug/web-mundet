@@ -19,6 +19,11 @@
     Cache-Control = "public, max-age=0, must-revalidate"
 
 [[headers]]
+  for = "/data.ca.json"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
   for = "/fonts/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
@@ -27,6 +32,19 @@
   for = "/img/*"
   [headers.values]
     Cache-Control = "public, max-age=86400"
+
+# Versión en catalán: /ca sirve ca.html (las crónicas en catalán viven en /ca/cronica/)
+[[redirects]]
+  from = "/ca"
+  to = "/ca.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/ca/"
+  to = "/ca"
+  status = 301
+  force = true
 
 # Direcciones de la web antigua de Wix (para no romper enlaces guardados ni Google)
 [[redirects]]
