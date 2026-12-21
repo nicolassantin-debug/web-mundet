@@ -230,7 +230,7 @@ PAIRS = [
 # cròniques (vista)
 ('Lo que pasó en la pista, jornada a jornada.', 'El que va passar a la pista, jornada a jornada.'),
 ('>Todas<', '>Totes<'), ('>Sénior masculino<', '>Sènior masculí<'), ('>Sénior femenino<', '>Sènior femení<'),
-("all:['img/fem-b.jpg','Primeros equipos'", "all:['img/fem-b.jpg','Primers equips'"),
+("all:['img/fem-b.webp','Primeros equipos'", "all:['img/fem-b.webp','Primers equips'"),
 ("'Sénior masculino · 1a Nacional'", "'Sènior masculí · 1a Nacional'"), ("'Sénior femenino A · 1a División'", "'Sènior femení A · 1a Divisió'"),
 ('Aún no hay crónicas de este equipo: llegarán cuando conectemos sus hojas de estadística.', 'Encara no hi ha cròniques d’aquest equip: arribaran quan connectem els seus fulls d’estadística.'),
 ('No se han podido cargar las crónicas.', 'No s’han pogut carregar les cròniques.'),

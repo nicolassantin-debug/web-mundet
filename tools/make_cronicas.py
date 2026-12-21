@@ -11,6 +11,14 @@ from datetime import date
 SITE = sys.argv[1]
 BASE = "https://web-mundet.netlify.app"
 
+# Las páginas cargan la copia .webp de cada foto; og:image y Google siguen usando el .jpg original.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import make_webp
+make_webp.run()
+def webp(p):
+    b, ext = os.path.splitext(p)
+    return b + ".webp" if ext.lower() in (".jpg", ".jpeg", ".png") else p
+
 L = {
  "es": dict(team={"SM": "Sénior masculino", "SF": "Sénior femenino", "SFA": "Sénior femenino A"},
             vs="vs", away="en casa de", mvp="MVP del partido", top="Máximos anotadores",
@@ -107,7 +115,7 @@ def page(c, D, lg, others):
               f'</ul></div><div><h3>{T["fix"]}</h3><ul>' + "".join(f"<li>{e(x)}</li>" for x in a["mejorar"]) +
               f'</ul></div></div><p class="note">{T["an"]}</p>')
     src = f'<p class="note">{T["ig"]}</p>' if c.get("fuente") == "instagram" else ""
-    more = "".join(f'<a href="{T["prefix"]}/cronica/{o["id"]}"><img src="/{e(o["foto"].lstrip("/"))}" alt="" loading="lazy"><span>{e(o["titulo"])}<small>{e(T["team"].get(o.get("equipo","SM"),""))} · {e(ddate(o, lg))}</small></span></a>' for o in others)
+    more = "".join(f'<a href="{T["prefix"]}/cronica/{o["id"]}"><img src="/{e(webp(o["foto"].lstrip("/")))}" alt="" loading="lazy"><span>{e(o["titulo"])}<small>{e(T["team"].get(o.get("equipo","SM"),""))} · {e(ddate(o, lg))}</small></span></a>' for o in others)
     title = f'{c["titulo"]} · CV Mundet'
     desc = c["entradilla"]
     ld = json.dumps({"@context": "https://schema.org", "@type": "NewsArticle", "headline": c["titulo"], "description": desc,
@@ -123,8 +131,8 @@ def page(c, D, lg, others):
 <meta property="og:image" content="{BASE}{e(img)}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/favicon.png"><meta name="theme-color" content="#0a1d45">
 <script type="application/ld+json">{ld}</script><style>{CSS}</style></head><body>
-<div class="top"><div class="w"><a href="{home}"><img src="/img/escudo.png" alt="">CV Mundet</a><a class="lng" href="{alt_url}" hreflang="{alt_lg}" lang="{alt_lg}">{T['other']}</a></div></div>
-<div class="hero"><img src="{e(img)}" alt=""><div class="w"><span class="pill">{e(team)} · {e(c['jornada'])}</span>
+<div class="top"><div class="w"><a href="{home}"><img src="/img/escudo.webp" alt="">CV Mundet</a><a class="lng" href="{alt_url}" hreflang="{alt_lg}" lang="{alt_lg}">{T['other']}</a></div></div>
+<div class="hero"><img src="{e(webp(img))}" alt=""><div class="w"><span class="pill">{e(team)} · {e(c['jornada'])}</span>
 <div class="score"><b class="{'w' if w else ''}">{c['marcador'][0]}–{c['marcador'][1]}</b><span>{T['vs'] if c['local'] else T['away']} {e(c['rival'])}<br>{e(ddate(c, lg))}</span></div>
 <div class="sets">{''.join(f'<span>{e(s)}</span>' for s in c.get('sets') or [])}</div></div></div>
 <main><div class="w"><h1>{e(c['titulo'])}</h1><p class="lead">{e(desc)}</p>
